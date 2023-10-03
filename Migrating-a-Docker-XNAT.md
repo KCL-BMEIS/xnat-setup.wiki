@@ -38,31 +38,3 @@ replacing [POSTGRESQL PASSWORD] with the actual password. The run:
 `sudo ./save_and_restore.sh restore`
 
 
-
-## XNAT 1.7
-
-To build an XNAT then migrate it to another system, use the *docker-migrate.sh* script:
-
-Open two terminals on the computer youa re building XNAT. In one window run:
-
-`sudo ./docker_migrate.sh 1`
-
-When XNAT is up and running, in the other window run:
-
-`sudo ./docker_migrate.sh 2`
-
-A directory will appear called 'backup'. This contains all the data and docker image. 
-
-Copy the entire XNAT install directory (including backup directpory) tot he computer to be deployed. 
-
-Open two terminals again. In one type:
-
-`sudo ./docker_migrate.sh 3`
-
-
-Wait 5 minutes for XNAT to appear. Then in the other terminal type:
-
-
-`sudo ./docker_migrate.sh 4`
-
-
