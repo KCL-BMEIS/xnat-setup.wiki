@@ -6,7 +6,7 @@
 
 [Developer notes](developer-notes)
 
-**XNAT 1.8:**
+**Installation and Upgrading:**
 
 - [Installation](XNAT-1.8-Installation)
 - [Configure](XNAT-Configuration-file-xnat.cfg)
@@ -16,19 +16,9 @@
 - [Upgrade](Upgrade)
 
 
-**XNAT 1.7:**
-- [Installation](XNAT-1.7-Installation)
-- [Configure](XNAT-Configuration-file-xnat.cfg)
-- [Optimise](Optimise)
-- [Configure Post-Install](Configure-XNAT-Post-Install)
-
-
 [Maintenance and Scripts](Maintenance-and-Scripts)
 
 [Updates and Upgrades](Upgrade)
-
-[Maintenance - XNAT v1.7](Maintenance-XNAT-v1.7)
-
 
 [Docker - Migrating an XNAT server](Migrating-a-Docker-XNAT)
 
