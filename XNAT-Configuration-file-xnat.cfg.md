@@ -1,4 +1,4 @@
-## XNAT 1.8
+## Optimise and Configure XNAT Setup Script:
 
 The xnat.cfg file is in 4 separate sections. XNAT, NGINX, TOMCAT and POSTGRESQL. 
 
@@ -132,40 +132,3 @@ Which versions of the XNAT plugins to install. See the [XNAT Website](https://ww
 
 *dqr_version*=1.0.2
 
-
-## XNAT 1.7
-
-**[xnat]**
-
-*xnat_name =*  Name of the XNAT Instance. No spaces, no underscores or other special characters.
-
-*xnat_host =* URL or IP Address of XNAT instance. 
-
-*xnat_admin_email* = XNAT Administrator Email configuration
-
-*xnat_smtp_server* = (default localhost)
-
-*xnat_storage* = Where the XNAT archive and cache folders are located. Default: /data/xnat/. 
-
-**If running inside a docker container, this is the location within the container, not the host server. Leave it as the default! If you wish to change the location of the shared storage on the host, edit the file *docker_setup.sh* and specify the shared storage location variable at the top of the file. (default: /xnat-setup-shared-volume)**
-
-*tomcat_user =* Tomcat user who runs the xnat instance. Leave as default *xnat*.
-
-*tomcat_pwd =* Password for Tomcat User
-
-*psql_user* = Postgresql Configuration - username and password. Leave as default *xnat*.
-
-*psql_pwd =* 
-
-**[nginx]**
-
-*ssl_state* = [on/off] - if SSL is on, the crt, key, trust files are required, and names given below. The trust certificate is optional. (examples given). You may have to [concatenate or convert some files](Maintenance-Docker) you are given to generate the files below.
-
-*ssl_crt*
- = nginx-selfsigned.crt
-
-*ssl_key* = nginx-selfsigned.key
-
-*ssl_trust* = nginx-selfsigned.crt
-
-*ssl_dhparem* = dhparam.pem - this is generated on the server. To generate run *openssl dhparam -out dhparam.pem 4096*
