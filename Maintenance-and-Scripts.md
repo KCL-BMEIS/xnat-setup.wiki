@@ -1,0 +1,177 @@
+* [Introduction](Home)
+* [Troubleshooting - Post Install](Troubleshooting-Common-Issues)
+
+## Scripts
+
+In the *Linux* directory are the scripts for managing XNAT.
+
+
+*./restart_and_clean.sh*  -  This deletes EVERYTHING and creates a fresh install. It will delete all data and docker containers and images.
+
+
+*./restart_tomcat.sh* - This will restart Tomcat on a running XNAT. This is required for installing new plugins.
+
+
+*./restart.sh* - This will restart the XNAT dfocker containers. This often solves some issues. See [Troubleshooting](Troubleshooting-Common-Issues).
+
+
+
+ 
+
+
+## Stopping and Restarting
+
+To stop:
+
+`sudo docker stack rm xnat-stack`
+
+To restart:
+
+`sudo [path-to]/xnat-setup/Linux/restart.sh`
+
+## Changing the Container Configuration (Ports, memory etc)
+
+When you install XNAT, a copy of the file *docker-compose-stack.yml* is created, renamed *docker-compose.yml* and modified according to the settings in xnat.cfg. If you wish to change the settings in the docker-compose.yml file, you must write the changes and restart XNAT as per instructions above. If you reinstall XNAT, *docker-compose.yml* will be overwritten. The most common reason you will change *docker-compose.yml* is to add or change ports to the container *xnat-web1* or change memory/cpu settings. These are described in other sections of the wiki.
+
+## Viewing and Changing all XNAT Site Config Settings:
+
+Examples: - allowing Projects to be deleted via UI, or view Manage Files
+
+The initial setting are taken from:
+ ./xnat/templates/site-config-template
+
+This is modified during the installation and used to set the initial site settings. To change these on working XNAT site, use swagger:
+
+ site-config-api - GET /siteconfig
+
+Click on *Try it out* and click on  *Execute*. This will return a json response that contains the entire site settings. This can be copied, altered and pasted into:
+
+
+ site-config-api - POST /siteconfig
+
+Click on *Try it out*, paste the new json in the properties window and click on  *Execute*.
+
+
+## Changing Postgresql Settings
+
+You may need to change your Postgresql settings to allow more connections for example or if more resources are available. First of all, determine your system resources:
+
+```
+    lscpu - cpus x Threads per Core = Number of CPU cores
+    lsmem - total online memory
+```
+You can use this calculator to optimise for your Postgresql:
+
+https://pgtune.leopard.in.ua/#/
+
+Select *postgresql V12*, *Linux*, *Web Application* and fill in the rest of the fields. Click on the *Generate* button. Copy and paste the contents of *postgresql.conf* tab into xnat.cfg, replacing the default values. The run the script:
+
+cd postgres
+sudo /set_postgres_db.sh
+
+This will change the Postgresql settings and save the running container as an image, replacing the existing postgres-xnat docker image.
+
+
+## Installing a logo into an existing XNAT 
+
+Make sure your logo is in *png* format, and anme it *logo.png*. Place this in:
+
+`[xnat_home]/scripts`
+
+Where *[xnat_home]* is specified in the *xnat.cg* file.  
+
+Then run:
+
+`sudo ./restart_tomcat.sh`
+
+## Installing Plugins on an Existing XNAT
+
+Place the new plugins in your [path-to]/xnat-setup/plugins folder of your install directory and run:
+
+`[path-to]/xnat-setup/Linux/restart_tomcat.sh`
+
+New plugins will be copied to the Docker container when tomcat is restarted.
+
+## Adding External Storage
+
+**If you are installing a fresh XNAT,** build XNAT with default *xnat_archive* set in the xnat.cfg file.
+
+Stop XNAT using the instructions at the top of the page. 
+
+Delete the directory:
+
+`sudo rm -f /xnat-data/xnat/archive/`
+
+create a directory on the storage:
+
+`sudo mkdir [path to storage]/archive `
+
+Create a *symlink*:
+
+`sudo ln -sf [path to storage]/archive /xnat-data/xnat/archive/`
+
+Start XNAT using the instructions at the top of the page. 
+
+If **moving an existing XNAT archive to external storage,** stop XNAT using the instructions at the top of the page and make a backup of the existing archive:
+
+`sudo cp -R /xnat-data/xnat/archive/  /xnat-data/xnat/archive_backup/`
+
+Move the archive to the storage:
+
+`sudo mv /xnat-data/xnat/archive/  [path to storage]/archive/`
+
+Create a symbolic link:
+
+`sudo ln -s [path to storage]/archive /xnat-data/xnat/archive/`
+
+Start XNAT using the instructions at the top of the page. If everything works as expected, you may want to delete or move the *archive_backup*.
+
+The JavaMelody XNAT monitoring page is useful to determine the number of connections and resources used by XNAT.
+
+
+## Creating and Installing SSL certificates
+
+A script in the */certs* folder can generate self-signed certificates, for testing.
+
+You should be given 4 files:
+* Private.key
+* ca_bundle (intermediate)
+* root.crt 
+* signed cert (certificate.crt)
+
+
+If you are given other formats (*pfx*  for example), you will need to convert these: 
+
+[https://knowledge.digicert.com/solution/SO26449.html](https://knowledge.digicert.com/solution/SO26449.html)
+
+
+You may need to concatenate some files:
+```
+cat certificate.crt ca_bundle.crt > bundle.pem
+cat root.crt ca_bundle.crt > trust.pem
+```
+
+These correlate to the files in the xnat.cfg file:
+```
+ssl_crt = bundle.pem
+ssl_key = private.key
+ssl_trust = trust.pem
+```
+You may also need a dhparam files. These are generated ont he server itself by running:
+
+`openssl dhparam -out dhparam.pem 4096`
+
+And in the xnat.cfg file:
+
+`ssl_dhparam_file=dhparam.pem`
+
+These must be placed in the */xnat-data/xnat/certificates* directory. 
+
+Nginx must then be restarted. Type *'docker ps'* to get a list of docker containers and find the ID of the nginx container. Then:
+
+_docker exec [nginx container ID] nginx -s reload_
+
+
+
+
+
