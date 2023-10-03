@@ -46,11 +46,6 @@ Some important [developer notes...](developer-notes)
 
 For installation of XNAT 1.8 see [XNAT 1.8 Installation](XNAT-1.8-Installation) 
 
-## XNAT 1.7:
-
-For installation of XNAT 1.7.6 or earlier, see [XNAT 1.7 Installation](XNAT-1.7-Installation) 
-
-
 
 
 
