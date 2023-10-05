@@ -1,4 +1,5 @@
-
+* [Home](Home)
+* [Installation](XNAT-1.8-Installation)
 
 Before being able to build XNAT behind a proxy, you will need the base docker images already downloaded. Normally, these would be pulled from the *docker hub* website during the build process, however due to the proxy this is not possible.
 

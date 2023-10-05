@@ -1,15 +1,3 @@
-* [XNAT Installation](XNAT-Installation-Overview)
-* [UFW, Ports and Firewall Configuration](UFW,-Ports-and-Firewall-Configuration)
-* [Configuring XNAT - xnat.cfg file](XNAT-Configuration-file-xnat.cfg)
-* [How to optimise XNAT](Optimise)
-* [Post-Install Steps](Configure-XNAT-Post-Install)
-* [Docker - Maintenance](Maintenance-Docker)
-* [Docker - Migrating an XNAT server](Migrating-a-Docker-XNAT)
-* [Developer Notes](developer-notes)
-* [Troubleshooting - Installation](Troubleshooting)
-* [Troubleshooting - Post Install](Troubleshooting-Common-Issues)
-
-
 
 
 ## Overview:
@@ -42,19 +30,12 @@ Some important [developer notes...](developer-notes)
 ## 
 
 
-## Installation - XNAT 1.8
+## Installation
 
-For installation of XNAT 1.8 see [XNAT 1.8 Installation](XNAT-1.8-Installation) 
-
-
+For installation of XNAT v1.8 see [XNAT Installation](XNAT-1.8-Installation) 
 
 
-* [XNAT Overview](XNAT-Installation-Overview)
-* [Configuring XNAT - xnat.cfg file](XNAT-Configuration-file-xnat.cfg)
-* [How to optimise XNAT](Optimise)
-* [Post-Install Steps](Configure-XNAT-Post-Install)
-* [Docker - Maintenance](Maintenance-Docker)
-* [Docker - Migrating an XNAT server](Migrating-a-Docker-XNAT)
-* [Developer Notes](developer-notes)
-* [Troubleshooting - Installation](Troubleshooting)
-* [Troubleshooting - Post Install](Troubleshooting-Common-Issues)
+* [XNAT-Setup Overview](XNAT-Installation-Overview)
+* [UFW, Ports and Firewall Configuration](UFW,-Ports-and-Firewall-Configuration)
+* [Developer notes](developer-notes)
+

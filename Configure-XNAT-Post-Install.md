@@ -1,3 +1,20 @@
+* [Home](Home)
+* [Installation](XNAT-1.8-Installation)
+
+
+## Set new admin password, Disable Default Admin and Guest users:
+
+- Log on as user: *admin*, pwd: *admin*.
+- Click on Users under *Administer*.
+- Click on the *xnat_admin* user defined in *xnat.cfg*. Make sure the user is *Verified* and *Enabled*.  Click on *Change Password* to set a new password.
+- Click Save
+- Log off the default Admin user. Log on using the new admin account. Go back to the *Users* page.
+- Click on user *Admin*. 
+- Deselect *Enabled*.
+- Repeat for Guest.
+
+![add_user](uploads/798178930d745ccfbe33650faef9af9b/add_user.png)
+
 ## Adding External Storage:
 
 The archive, database and log files are localted int eh */xnat-data* directory as explained the [XNAT Setup Overview](XNAT-Installation-Overview)
@@ -36,8 +53,6 @@ echo "00 02 * * * rsync -avu --delete /xnat-data/xnat/scripts/pg_dump  [path to 
 sudo crontab -u root mycronjobs
 ```
 
-
-
 ## Configure DQR
 
 https://gitlab.com/KCL-BMEIS/Data-Analytics/DaDa/-/wikis/DQR-Pluigin-and-Testing
@@ -46,15 +61,3 @@ https://gitlab.com/KCL-BMEIS/Data-Analytics/DaDa/-/wikis/DQR-Pluigin-and-Testing
 
 https://gitlab.com/KCL-BMEIS/Data-Analytics/DaDa/-/wikis/Configure-the-Container-Service-and-Installing-Facemasking-Container
 
-## Set new admin password, Disable Default Admin and Guest users:
-
-- Log on as user: *admin*, pwd: *admin*.
-- Click on Users under *Administer*.
-- Click on the *xnat_admin* user defined in *xnat.cfg*. Make sure the user is *Verified* and *Enabled*.  Click on *Change Password* to set a new password.
-- Click Save
-- Log off the default Admin user. Log on using the new admin account. Go back to the *Users* page.
-- Click on user *Admin*. 
-- Deselect *Enabled*.
-- Repeat for Guest.
-
-![add_user](uploads/798178930d745ccfbe33650faef9af9b/add_user.png)

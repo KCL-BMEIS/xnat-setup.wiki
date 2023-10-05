@@ -1,11 +1,6 @@
 * [Home](Home)
-* [XNAT Installation](XNAT-Installation-Overview)
-* [UFW, Ports and Firewall Configuration](UFW,-Ports-and-Firewall-Configuration)
-* [Configuring XNAT - xnat.cfg file](XNAT-Configuration-file-xnat.cfg)
-* [How to optimise XNAT](Optimise)
-* [Docker - Maintenance](Maintenace-Docker)
-* [Docker - Migrating an XNAT server](Migrating-a-Docker-XNAT)
-* [Developer Notes](developer-notes)
+* [Installation](XNAT-1.8-Installation)
+
 
 ## Installation errors:
 
@@ -40,7 +35,7 @@ Nginx log files can be found in:
 
 **Postgresql Database debugging**
 
-Occasionally when starting XNAT, an sql error may occur. This will be found in */data/xnat/home/logs/sql.log*. You may have to reindex the database:
+Occasionally when starting XNAT, an sql error may occur. This will be found in */xnat-data/xnat/tomcat_logs/sql.log*. You may have to reindex the database:
 
 ```
 sudo [install path]/xnat-setup/docker/docker-bash.sh   (if connecting to Dockerised XNAT)
@@ -60,7 +55,7 @@ Check to see if all docker containers are running:
 
 `docker ps`
 
-All three containers should be running  - _xnat-stack_xnat-nginx1, xnat-stack_xnat-db1, xnat-stack_xnat-web1._
+All three containers should be running  - _xnat-stack_xnat-nginx, xnat-stack_xnat-db, xnat-stack_xnat-web._
 
 Try restarting tomcat:
 

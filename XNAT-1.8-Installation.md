@@ -51,7 +51,7 @@ cd xnat-setup
 
 **Place optional plugins in /plugins folder**
 
-The most common plugins are configured in *xnat.cfg* configuration file and downloaded during installation. However any plugins not available via the *xnat.cfg* file need to be placed in the *plugins* folder. Plugins can also be installed once XNAT is installed.
+The most common plugins are configured in *xnat.cfg* configuration file and downloaded during installation. However, any plugins not available via the *xnat.cfg* file need to be placed in the *plugins* folder. Plugins can also be installed once XNAT is installed.
 
 **Copy your SSL certificates into the /cert folder.**
 
@@ -101,7 +101,7 @@ XNAT will be ready and accessible on a web-browser when you see:
 
 You can stop the script using *Ctrl-C* or wait for the script to timeout.
 
-A directory */xnat-data* cotnaining the archive, database and log files is created, as described in the [XNAT Setup Overview](XNAT-Installation-Overview)
+A directory */xnat-data* containing the archive, database and log files is created, as described in the [XNAT Setup Overview](XNAT-Installation-Overview)
 
 **Adding External Storage:**
 
@@ -125,7 +125,7 @@ Get the Container ID for *xnat-stack_xnat-web1.1*. Then save the container:
 
 **Installing on a Mac or Windows:**
 
-The *docker_setup* script works on MacOS, however you must remove any *volumes* from the *docker-compose* files beforehand. This is because of some MacOS folder permissions error, preventing the folder being mounted (shared between the Host computer and the Docker container). This is NOT guaranteed to work.
+The *docker_setup* script works on macOS, however you must remove any *volumes* from the *docker-compose* files beforehand. This is because of some macOS folder permissions error, preventing the folder being mounted (shared between the Host computer and the Docker container). This is NOT guaranteed to work.
 
 The script may work under Windows using WSL. Again, this has NOT been tested. 
 

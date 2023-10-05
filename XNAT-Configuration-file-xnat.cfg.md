@@ -1,3 +1,8 @@
+
+* [Home](Home)
+* [Installation](XNAT-1.8-Installation)
+
+
 ## Optimise and Configure XNAT Setup Script:
 
 The xnat.cfg file is in 4 separate sections. XNAT, NGINX, TOMCAT and POSTGRESQL. 

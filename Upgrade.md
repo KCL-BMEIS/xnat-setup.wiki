@@ -1,4 +1,5 @@
-
+* [Home](Home)
+* [Installation](XNAT-1.8-Installation)
 
 ## Automatic Upgrade of xnat-setup:
 

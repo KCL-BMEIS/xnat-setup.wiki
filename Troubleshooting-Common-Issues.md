@@ -1,10 +1,11 @@
-* Debugging
-* Server Issues
-* *failed to create table* Error opening tab on Project Page
-* Unable to delete subject/project
-* Firewall/DQR
-* DQR Upgrade bug
-* Tomcat fails when using XNAT Desktop
+* [Debugging](Troubleshooting-Common-Issues#debugging)
+* [Lost access to PACS from XNAT](Troubleshooting-Common-Issues#lost-access-to-pacs-from-xnat)
+* [Broken databases...how to restore from backup](Troubleshooting-Common-Issues#broken-database-restore-from-a-backup)
+* [*failed to create table* Error opening tab on Project Page](Troubleshooting-Common-Issues#failed-to-create-table-error-opening-tab-on-project-page)
+* [Unable to delete subject/project](Troubleshooting-Common-Issues#unable-to-delete-subject)
+* [Firewall/DQR](Troubleshooting-Common-Issues#firewalldqr)
+* [DQR Upgrade bug](Troubleshooting-Common-Issues#dqr-upgrade-bug)
+* Tomcat Stops When Downloading Zipped Sessions
 
 
 ## Do NOT attempt to rebuild XNAT. 
@@ -161,9 +162,9 @@ If the data is received, but not processed and returns an error in the preachive
 https://groups.google.com/g/xnat_discussion/c/HwER8wwYe8g
 
 
-## Tomcat Stops When Using XNAT Desktop...
+## Tomcat Stops When Downloading Zipped Sessions...
 
-People often use XNAT Desktop to download zipped sessions - often 10s of GBs in size. This causes Tomcat to stop. Tell the person trying to download giant zip files to stop. 
+People often download very large zip files from the web interface - often 10s of GBs in size. This causes Tomcat to stop due to memory issues. Tell the person trying to download giant zip files to stop and use the XNAT Desktop CLient  (which uses REST to download individual files). 
 
 
 
