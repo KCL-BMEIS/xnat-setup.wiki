@@ -1,4 +1,6 @@
-* [Introduction](Home)
+
+* [Home](Home)
+* [Installation](XNAT-1.8-Installation)
 * [Troubleshooting - Post Install](Troubleshooting-Common-Issues)
 
 ## Scripts
@@ -31,7 +33,7 @@ To restart:
 
 ## Changing the Container Configuration (Ports, memory etc)
 
-When you install XNAT, a copy of the file *docker-compose-stack.yml* is created, renamed *docker-compose.yml* and modified according to the settings in xnat.cfg. If you wish to change the settings in the docker-compose.yml file, you must write the changes and restart XNAT as per instructions above. If you reinstall XNAT, *docker-compose.yml* will be overwritten. The most common reason you will change *docker-compose.yml* is to add or change ports to the container *xnat-web1* or change memory/cpu settings. These are described in other sections of the wiki.
+When you install XNAT, a copy of the file *docker-compose-stack.yml* is created, renamed *docker-compose.yml* and modified according to the settings in xnat.cfg. If you wish to change the settings in the docker-compose.yml file, you must write the changes and restart XNAT as per instructions above. If you reinstall XNAT, *docker-compose.yml* will be overwritten. The most common reason you will change *docker-compose.yml* is to add or change ports to the container *xnat-web* or change memory/cpu settings. These are described in other sections of the wiki.
 
 ## Viewing and Changing all XNAT Site Config Settings:
 
@@ -94,7 +96,7 @@ New plugins will be copied to the Docker container when tomcat is restarted.
 
 ## Adding External Storage
 
-**If you are installing a fresh XNAT,** build XNAT with default *xnat_archive* set in the xnat.cfg file.
+**If you are installing a fresh XNAT,** build XNAT with default *xnat_home* set in the xnat.cfg file (*/xnat-data/xnat*).
 
 Stop XNAT using the instructions at the top of the page. 
 
@@ -157,7 +159,7 @@ ssl_crt = bundle.pem
 ssl_key = private.key
 ssl_trust = trust.pem
 ```
-You may also need a dhparam files. These are generated ont he server itself by running:
+You may also need a dhparam files. These are generated on the server itself by running:
 
 `openssl dhparam -out dhparam.pem 4096`
 

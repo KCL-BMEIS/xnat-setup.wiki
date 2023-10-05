@@ -5,7 +5,7 @@
 * [Unable to delete subject/project](Troubleshooting-Common-Issues#unable-to-delete-subject)
 * [Firewall/DQR](Troubleshooting-Common-Issues#firewalldqr)
 * [DQR Upgrade bug](Troubleshooting-Common-Issues#dqr-upgrade-bug)
-* Tomcat Stops When Downloading Zipped Sessions
+* [Tomcat Stops When Downloading Zipped Sessions](Troubleshooting-Common-Issues#tomcat-stops-when-downloading-zipped-sessions)
 
 
 ## Do NOT attempt to rebuild XNAT. 
