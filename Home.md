@@ -27,15 +27,10 @@ More on firewalls, firewall configuration and mapping ports on Docker can be fou
 
 Some important [developer notes...](developer-notes)
 
-## 
-
 
 ## Installation
 
 For installation of XNAT v1.8 see [XNAT Installation](XNAT-1.8-Installation) 
 
 
-* [XNAT-Setup Overview](XNAT-Installation-Overview)
-* [UFW, Ports and Firewall Configuration](UFW,-Ports-and-Firewall-Configuration)
-* [Developer notes](developer-notes)
-
+**Next step:** [XNAT-Setup Overview](XNAT-Installation-Overview)

@@ -1,10 +1,5 @@
 * [Home](Home)
-* [Configuring XNAT - xnat.cfg file](XNAT-Configuration-file-xnat.cfg)
-* [How to optimise XNAT](Optimise)
-* [Docker - Maintenance](Maintenace-Docker)
-* [Docker - Migrating an XNAT server](Migrating-a-Docker-XNAT)
-* [Developer Notes](developer-notes)
-
+* [Installation](XNAT-1.8-Installation)
 
 ## XNAT v1.8:
 
@@ -91,5 +86,7 @@ Additional set-up log files are located in:
 /xnat-data/xnat/scripts/logs/
 ```
 
-Next step: [Install XNAT 1.8](XNAT-1.8-Installation)
+**Next step:** [UFW, Ports and Firewall Configuration](UFW,-Ports-and-Firewall-Configuration)
+
+
 

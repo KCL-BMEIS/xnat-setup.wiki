@@ -137,3 +137,6 @@ Which versions of the XNAT plugins to install. See the [XNAT Website](https://ww
 
 *dqr_version*=1.0.2
 
+
+**Optional Next step:** [Installing Behind a Proxy](Installing-Behind-a-Proxy)
+**Next step:** [Configure Post-Install](Configure-XNAT-Post-Install)

@@ -24,4 +24,4 @@ proxy_url=http://20.20.20.20
 proxy_port=3128
 ```
 
-Then [continue](XNAT-1.8-Installation) with the installation steps.
+**Next step:** [Configure Post-Install](Configure-XNAT-Post-Install)

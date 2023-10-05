@@ -52,3 +52,4 @@ DICOM images sent via port 104 from PACS will be redirected to port 8104 inside 
 
 You can add or remap ports to an existing XNAT. When you build XNAT a copy of the docker-compose-stack.yml file is made and renamed *docker-compose.yml*. You can make changes to this new file on an existing XNAT and [restart XNAT as per the *maintenance* page](Maintenance-Docker). 
 
+**Next step:** [Install XNAT 1.8](XNAT-1.8-Installation)

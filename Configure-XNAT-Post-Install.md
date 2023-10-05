@@ -1,5 +1,6 @@
 * [Home](Home)
 * [Installation](XNAT-1.8-Installation)
+* [Troubleshooting - Installation](Troubleshooting)
 
 
 ## Set new admin password, Disable Default Admin and Guest users:
@@ -60,4 +61,5 @@ https://gitlab.com/KCL-BMEIS/Data-Analytics/DaDa/-/wikis/DQR-Pluigin-and-Testing
 ## Configure Container Service
 
 https://gitlab.com/KCL-BMEIS/Data-Analytics/DaDa/-/wikis/Configure-the-Container-Service-and-Installing-Facemasking-Container
+
 
