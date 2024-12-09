@@ -9,7 +9,7 @@ An overview of software installed and the file structure can be found [here](XNA
 
 ## Requirements:
 
-* OS: Linux - recommend Ubuntu 20.04. Mac is possible using Docker. 
+* OS: Linux - recommend Ubuntu 24.04. Mac is possible using Docker. 
 * Docker: [Docker Installation Instructions](https://docs.docker.com/install/)
 * Static IP address. 
 
