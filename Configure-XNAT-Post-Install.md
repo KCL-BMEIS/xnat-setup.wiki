@@ -37,6 +37,34 @@ As of XNAT 1.9, the container service sets the Image Hosts registry as https..do
 
 ![add_user](uploads/798178930d745ccfbe33650faef9af9b/add_user.png)
 
+# #Adding LDAP server.
+
+Under ./Linux/LDAP is a script and instructions to install LDAP connectivity. You need the LDAP xnat plugin installed (configure in xnat.cfg).
+
+Please read the documentaion fully:
+
+https://wiki.xnat.org/xnat-tools/xnat-ldap-authentication-plugin
+
+In ./Linux/LDAP edit the *-provider.properties file(s) with your authenticator server(s).
+
+Run:
+
+    docker build -f Dockerfile-add-ldap -t xnat:ldap .
+
+Note, if you are not using the default xnat:latest docker image in your docker-compose.yml file, then edit Dockerfile-add-ldap before running the above, using your image as the base image.
+
+Change the docker image used by xnat-web in docker-compose.yml to xnat-ldap and run ./restart.sh
+
+In User Auth Settings add additional authenticator, for example:
+
+    localdb,ldapsandbox
+
+The dockerfile-add-ldap file adds the authenticator properties file inside the container:
+
+    /data/xnat/home/config/auth/
+
+
+
 ## Adding External Storage:
 
 The archive, database and log files are localted int eh */xnat-data* directory as explained the [XNAT Setup Overview](XNAT-Installation-Overview)
