@@ -4,11 +4,11 @@
 
 ## Configure Container Service registry:
 
-As of XNAT 1.9, the container service sets the Image Hosts registry as https://dockerhub... This will fail with Swarm mode enabled, and 'https://' must be removed. Edit the settings. If using a private registry, omit the https://.
+As of XNAT 1.9, the container service sets the Image Hosts registry as https..dockerhub. This will fail with Swarm mode enabled, and 'https://' must be removed. Edit the settings. If using a private registry, omit the https://.
 
 - Click on Plugin Settings under *Administer*.
 - Click on Edit for the registry: Compute Backend -> Image Hosts -> Edit
-- remove https:// - https://hub.docker.com -> hub.docker.com
+- remove https:// - https:// hub.docker.com -> hub.docker.com
 
 
 ## Set new admin password, Disable Default Admin and Guest users:
