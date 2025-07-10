@@ -2,6 +2,15 @@
 * [Installation](XNAT-1.8-Installation)
 * [Troubleshooting - Installation](Troubleshooting)
 
+## Configure Host Cron Jobs:
+
+Several scripts are available to run on the host, under *scripts_host* directory. 
+
+Nginx base image is alpine and does not have cron installed. Therefore to perform logrotate, it needs to be performed as a cron job on the host server. 
+
+*site_monitor.sh*: This will restart the xnat containers if the server is not responding.  
+
+
 ## Configure Container Service registry:
 
 As of XNAT 1.9, the container service sets the Image Hosts registry as https..dockerhub. This will fail with Swarm mode enabled, and 'https://' must be removed. Edit the settings. If using a private registry, omit the https://.
