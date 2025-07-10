@@ -4,11 +4,15 @@
 
 ## Configure Host Cron Jobs:
 
-Several scripts are available to run on the host, under *scripts_host* directory. 
+Several optional scripts are available to run on the host, under *scripts_host* directory. 
 
-Nginx base image is alpine and does not have cron installed. Therefore to perform logrotate, it needs to be performed as a cron job on the host server. 
+*cronjobs.txt* - this contains suggested cronjobs.
+
+Nginx base image is alpine and does not have cron installed. Therefore to perform logrotate, it needs to be performed as a cron job on the host server. It is HIGHLY recommended to install this, else your nginx log files will increase to a very large size. 
 
 *site_monitor.sh*: This will restart the xnat containers if the server is not responding.  
+
+You may want to rsync backups from the server. A cronjob exists to do this. 
 
 
 ## Configure Container Service registry:
