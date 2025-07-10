@@ -37,7 +37,7 @@ As of XNAT 1.9, the container service sets the Image Hosts registry as https..do
 
 ![add_user](uploads/798178930d745ccfbe33650faef9af9b/add_user.png)
 
-# #Adding LDAP server.
+## Adding LDAP server.
 
 Under ./Linux/LDAP is a script and instructions to install LDAP connectivity. You need the LDAP xnat plugin installed (configure in xnat.cfg).
 
