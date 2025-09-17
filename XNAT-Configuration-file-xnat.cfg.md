@@ -89,6 +89,8 @@ These settings are not currently used.
 
 *memory* = 
 
+This is used when performing a postgreql dump or restore in parallel:
+
 *cpu_cores* =
 
 **TOMCAT:**
@@ -140,6 +142,11 @@ Which versions of the XNAT plugins to install. See the [XNAT Website](https://ww
 
 *dqr_version*=1.0.2
 
+*jupyter_version*=1.8.8.2
+
+You can specify the docker subnet that docker uses, to avoid clashes with other network devices etc:
+
+*docker_subnet=*
 
 **Optional Next step:** [Installing Behind a Proxy](Installing-Behind-a-Proxy)
 **Next step:** [Configure Post-Install](Configure-XNAT-Post-Install)
