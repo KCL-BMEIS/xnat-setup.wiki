@@ -28,7 +28,7 @@ Some important [developer notes...](developer-notes)
 
 ## Installation
 
-For installation of XNAT v1.8 see [XNAT Installation](XNAT-Installation) 
+For installation of XNAT see [XNAT Installation](XNAT-1.8-Installation) 
 
 
 **Next step:** [XNAT-Setup Overview](XNAT-Installation-Overview)
