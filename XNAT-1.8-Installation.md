@@ -44,7 +44,7 @@ Follow this [guide](https://docs.docker.com/engine/install/ubuntu/)
 
 **Retrieve the xnat-setup script:**
 ```
-git clone [git@github.com:KCL-BMEIS/xnat-setup.git](https://github.com/KCL-BMEIS/xnat-setup.git)
+git clone https://github.com/KCL-BMEIS/xnat-setup.git
 cd xnat-setup
 ```
 
@@ -76,6 +76,7 @@ If you want to install a logo in *.png* format, name it *logo.png* and place in 
 **Configure Firewall:**
 
 Read [*this*](UFW,-Ports-and-Firewall-Configuration) to configure your firewall.
+
 
 **Optimise and Fill in the Configuration file, xnat.cfg:**
 
@@ -109,17 +110,6 @@ If you are using external storage to store your images, use the default settings
 **Configure XNAT post-install:**
 
 You must take steps to finish configuring the various components of XNAT when you log in. Please read [the post-install instructions](Configure-XNAT-Post-Install).
-
-
-**Create a backup of XNAT container:**
-
-Get the list of Docker containers:
-
-`docker ps`
-
-Get the Container ID for *xnat-stack_xnat-web1.1*. Then save the container:
-
-`docker commit [container ID] xnat`
 
 
 **Installing on a Mac or Windows:**
