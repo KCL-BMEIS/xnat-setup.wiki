@@ -2,10 +2,9 @@
 
 ## Overview:
 
-The xnat-setup scripts installs all the necessary software and file structures required for an XNAT. A docker container is similar to a Virtual Machine, therefore it does not affect the host computer and agnostic to the operating system of the host computer. 
+The xnat-setup script creates an XNAT Docker stack and all the necessary software, maintenance scripts and file structures required for an XNAT server. A docker container is similar to a Virtual Machine, therefore it does not affect the host computer and agnostic to the operating system of the host computer. 
 
 An overview of software installed and the file structure can be found [here](XNAT-Installation-Overview)
-
 
 ## Requirements:
 
@@ -29,7 +28,7 @@ Some important [developer notes...](developer-notes)
 
 ## Installation
 
-For installation of XNAT v1.8 see [XNAT Installation](XNAT-1.8-Installation) 
+For installation of XNAT v1.8 see [XNAT Installation](XNAT-Installation) 
 
 
 **Next step:** [XNAT-Setup Overview](XNAT-Installation-Overview)
