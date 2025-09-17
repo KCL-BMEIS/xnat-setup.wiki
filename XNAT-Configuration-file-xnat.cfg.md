@@ -1,6 +1,6 @@
 
 * [Home](Home)
-* [Installation](XNAT-1.8-Installation)
+* [Installation](XNAT-Installation)
 
 
 ## Optimise and Configure XNAT Setup Script:
