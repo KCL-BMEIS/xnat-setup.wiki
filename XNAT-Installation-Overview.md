@@ -61,7 +61,7 @@ Tomcat:
               ./scripts
               ./inbox
 
-/xnat-data/import_data
+/xnat-data/import_data  - place directories of sessions here and they are automatically imported into XNAT. 
                
 
 
