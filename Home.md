@@ -2,7 +2,7 @@
 
 ## Overview:
 
-The xnat-setup scripts installs all the necessary software and file structures required for an XNAT server. It can install it on either directly on a computer/server or within Docker containers. A docker container is similar to a Virtual Machine, therefore it does not affect the host computer and agnostic to the operating system of the host computer. 
+The xnat-setup scripts installs all the necessary software and file structures required for an XNAT. A docker container is similar to a Virtual Machine, therefore it does not affect the host computer and agnostic to the operating system of the host computer. 
 
 An overview of software installed and the file structure can be found [here](XNAT-Installation-Overview)
 
@@ -11,7 +11,6 @@ An overview of software installed and the file structure can be found [here](XNA
 
 * OS: Linux - recommend Ubuntu 24.04. Mac is possible using Docker. 
 * Docker: [Docker Installation Instructions](https://docs.docker.com/install/)
-* Static IP address. 
 
 ## Definitions:
 
