@@ -30,7 +30,7 @@ Some important [developer notes...](developer-notes)
 
 ## Installation
 
-For installation of XNAT see [XNAT Installation](XNAT-1.8-Installation) 
+For installation of XNAT see [XNAT Installation](XNAT-Installation) 
 
 
 **Next step:** [XNAT-Setup Overview](XNAT-Installation-Overview)
