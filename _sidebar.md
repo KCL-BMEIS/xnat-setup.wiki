@@ -8,7 +8,7 @@
 
 **Installation and Upgrading:**
 
-- [Installation](XNAT-1.8-Installation)
+- [Installation](XNAT-Installation)
 - [Configure](XNAT-Configuration-file-xnat.cfg)
 - [Installing Behind a Proxy](Installing-Behind-a-Proxy)
 - [Configure Post-Install](Configure-XNAT-Post-Install)
