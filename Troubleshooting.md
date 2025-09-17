@@ -1,5 +1,5 @@
 * [Home](Home)
-* [Installation](XNAT-1.8-Installation)
+* [Installation](XNAT-Installation)
 
 
 ## Installation errors:
