@@ -6,11 +6,11 @@ Before being able to build XNAT behind a proxy, you will need the base docker im
 As there are multiple containers in the docker service, a *universal* proxy setting in docker cannot be used. However you can set the [universal proxy](https://docs.docker.com/network/proxy/) then pull the images:
 
 ```
-docker pull tomcat:9-jdk8-temurin-focal
+docker pull tomcat:9-jdk8-temurin-noble
 
 docker pull nginx:stable-alpine
 
-docker pull postgres:12
+docker pull postgres:16
 ```
 
 then you must unset the universal proxy in order to build XNAT.
