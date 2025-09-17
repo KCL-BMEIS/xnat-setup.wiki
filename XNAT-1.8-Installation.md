@@ -7,9 +7,8 @@ An overview of software installed and the file structure can be found [here](XNA
 
 ## Requirements:
 
-* OS: Linux - recommend Ubuntu 20.04. Mac is possible using Docker. 
+* OS: Linux - recommend Ubuntu 24.04. Mac is possible using Docker. 
 * Docker Engine - [Docker Installation Instructions](https://docs.docker.com/engine/)
-* Static IP address. 
 
 ## Definitions:
 
@@ -45,7 +44,7 @@ Follow this [guide](https://docs.docker.com/engine/install/ubuntu/)
 
 **Retrieve the xnat-setup script:**
 ```
-git clone https://gitlab.com/KCL-BMEIS/Data-Analytics/xnat-setup.git
+git clone [git@github.com:KCL-BMEIS/xnat-setup.git](https://github.com/KCL-BMEIS/xnat-setup.git)
 cd xnat-setup
 ```
 
