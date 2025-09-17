@@ -18,7 +18,15 @@ In the *Linux* directory are the scripts for managing XNAT.
 
 
 
- 
+ ## Installing Site Monitor Script:
+
+There is a script that checks whether the XNAT website is available and restarts the XNAT docker stack if not. The script is located in 
+
+*./scripts/host_scripts/site_monitor.sh*.
+
+Please add the site and email addresses to notify at the top of the script. To install you must add as a cronjob.
+
+*cronjobs.txt* includes the cron command to run hourly.  
 
 
 ## Stopping and Restarting
