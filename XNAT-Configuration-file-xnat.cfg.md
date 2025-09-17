@@ -50,6 +50,9 @@ If docker containers are running on the same server, you will have to ensure to 
 
 Where XXXX is the memory in MB required to launch the container - if there is insufficient free memory, the Batch launcher will wait.
 
+You can also adjust the Max Concurrent Finalizing Jobs in the Plugin Settings/Edit Container Service Host:
+
+<img width="652" height="577" alt="image" src="https://github.com/user-attachments/assets/a4b58a4d-54cc-4167-820d-da750536732a" />
 
 ## XNAT.cfg file:
 
