@@ -16,6 +16,8 @@ In the *Linux* directory are the scripts for managing XNAT.
 
 *./restart.sh* - This will restart the XNAT dfocker containers. This often solves some issues. See [Troubleshooting](Troubleshooting-Common-Issues).
 
+*./update_xnat_war.sh* - for just updating the XNAT war file (for minor releases), you can run this. 
+
 
 
  ## Installing Site Monitor Script:
