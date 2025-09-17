@@ -1,7 +1,7 @@
 * [Home](Home)
 * [Installation](XNAT-1.8-Installation)
 
-## XNAT v1.8:
+## XNAT:
 
 
 
@@ -9,9 +9,9 @@ XNAT is a Java web application, written in Java. Apache Tomcat is an open-source
 
 Using this xnat-setup script, XNAT is deployed as a docker stack. 3 docker containers run together in a network. The three base images are:
 
-* Tomcat/JDK  - Tomcat version 9 latest - Docker image: [tomcat:9-jdk8-temurin-focal](https://hub.docker.com/_/tomcat)
+* Tomcat/JDK  - Tomcat version 9 latest - Docker image: [tomcat:9-jdk8-temurin-noble](https://hub.docker.com/_/tomcat)
 
-* Postgresql - Version: 12 - Docker image: [postgres:12](https://hub.docker.com/_/postgres)
+* Postgresql - Version: 16 - Docker image: [postgres:16](https://hub.docker.com/_/postgres)
 
 * [nginx:stable-alpine](https://hub.docker.com/_/nginx)
 
@@ -21,7 +21,7 @@ During the build process, XNAT is downloaded as a *.war* file, for example xnat.
 
 `/usr/local/tomcat/webapps/ROOT`
 
-This is the location inside the Tomcat container filesystem, and not on the host filesystem. 
+This is the location inside the Tomcat Docker container filesystem, and not on the host filesystem. 
 
 **Postgresql:**
 
