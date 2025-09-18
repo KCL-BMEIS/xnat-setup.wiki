@@ -19,12 +19,6 @@ An overview of software installed and the file structure can be found [here](XNA
 
 **Docker:** Docker is a technology that enables software and servers to be packaged into lightweight virtual machines - the software, operating system and dependencies are packaged into '*images*' and these images can be run in '*containers*'. 
 
-## Important notes - Firewall Configuration:
-
-The script installs the firewall configuration tool UFW, however it is disabled by default. If running XNAT within a Docker container, follow the [guide](UFW,-Ports-and-Firewall-Configuration) to install UFW on the host server and configure the firewall. If installing XNAT directly on the server, configure the firewall following the [guide](UFW,-Ports-and-Firewall-Configuration).
-
-More on firewalls, firewall configuration and mapping ports on Docker can be found [here](UFW,-Ports-and-Firewall-Configuration)
-
 Some important [developer notes...](developer-notes)
 
 
