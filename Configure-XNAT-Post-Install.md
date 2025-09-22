@@ -72,6 +72,20 @@ The archive, database and log files are localted int eh */xnat-data* directory a
 
 To change the location, for example locating the archive data on external storage, read [Maintenance and Scripts](Maintenance-and-Scripts)
 
+## Configure clean_logs.sh maintenance script.
+
+A nightly cronjob runs that cleans the server of log files etc. This file is:
+
+/xnat-data/xnat-scripts/cronjobs/clean_logs.sh
+
+You may want to add the postgresql backups to the list:
+
+find /data/scripts/pg_backup/ -type f -mtime +10 -delete
+
+find /data/scripts/pg_backup/* type d -mtime +10 | xargs rm -rf
+
+This will remove backups older than 10 days.
+
 
 ## Backup
 
