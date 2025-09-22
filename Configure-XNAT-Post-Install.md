@@ -96,7 +96,7 @@ A nightly dump of the database is made:
 
 */xnat-data/xnat/scripts/pg_dump*
 
-These should be regularly backed up. For example, if you ahve network storage, you could sync this folder nightly and add as a nightly job. This example syncs pg_dump at 2am every night:
+These should be regularly backed up. For example, if you have network storage, you could sync this folder nightly and add as a nightly job. This example syncs pg_dump at 2am every night:
 ```
 sudo crontab -l > mycronjobs
 echo "00 02 * * * rsync -avu --delete /xnat-data/xnat/scripts/pg_dump  [path to network location]" >> mycronjobs
