@@ -36,7 +36,7 @@ If you wish to only update individual docker base images of Nginx and Postgresql
 
 [update_images.sh](uploads/754e6e7ca8eb2715c42569b7d75f926a/update_images.sh)
 
-In the script, the base Docker images can be edited. You can then run the script - Warning! This will restart XNAT:
+You can then run the script - Warning! This will restart XNAT:
 
 ```
 cd Linux
