@@ -25,18 +25,23 @@ Select *postgresql V16*, *Linux*, *Web Application* and click on the *Generate* 
 
 You may want to increase Tomcat resource, for example *Xms=1024, Xmx=4096*. You can do this in the *xnat.cfg* files.
 
-Currently, *docker-compose-stack.yml* needs to be manually edited to set the limits for the separate docker-containers. Each container (tomcat server, postgresql database, nginx) has the following entry:
+You can edit docker-compose-stack.yml to change the default resources that are reserved for PostgreSQL. 
 
-```
-          resources:
-            limits:
-              cpus: '2'
-              memory: 4000M
-```
+`          resources:`
+            `reservations:`
+              `cpus: '3'`
+              `memory: 4000M`
 
-There should be sufficient resources allocated to cover the tomcat and Postgresql settings. The default is for 8GB Ram, 6cpu cores. 
+For large databases, you may want to increase this. In addition, large Postgresql databases will fail in docker unless the _shared memory_ is increased from the default. This has been added to docker-compose-stack.yml as a mounted volume:
 
-When you build XNAT a copy of the docker-compsoe-stack.yml is made and renamed *docker-compose.yml*. You can make changes to this new file on an existing XNAT and [restart XNAT as per the *maintenance* page](Maintenance-Docker).
+`       volumes:`
+         `# set shared memory limit when using docker compose - default 64mb, too small. Set to 1GB`
+         `- type: tmpfs`
+           `target: /dev/shm`
+           `tmpfs:`
+             `size: 124000000`
+
+When you build XNAT a copy of the docker-compose-stack.yml is made and renamed *docker-compose.yml*. You can make changes to this new file on an existing XNAT and [restart XNAT as per the *maintenance* page](Maintenance-Docker).
 
 **Large Batch Processing:**
 
