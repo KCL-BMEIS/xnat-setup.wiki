@@ -18,6 +18,8 @@ In the *Linux* directory are the scripts for managing XNAT.
 
 *./update_xnat_war.sh* - for just updating the XNAT war file (for minor releases), you can run this. 
 
+*./update_images* - this updates XNAT the base images of postgresql and nginx. It restarts XNAT.
+
 
 
  ## Installing Site Monitor Script:
