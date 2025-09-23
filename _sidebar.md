@@ -16,7 +16,7 @@
 - [Upgrade](Upgrade)
 
 
-[Restoring PostgreSQL Database from a Backup](Restoring-Postgresql-Database-from-Backup)
+[Backup and Restoring PostgreSQL Database](Postgresql-Database-‐-Backup-and-Restore)
 
 [Maintenance and Scripts](Maintenance-and-Scripts)
 
