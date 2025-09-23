@@ -15,11 +15,11 @@ _/xnat-data/xnat/scripts/pg_backup_
 
 There are three options for backup, and this can be changed at any time by editing the config file.
 
-pg_dump's custom dump format:  Using the zlib compression library installed, the custom dump format will compress data as it writes it to the output file. This will produce dump file sizes similar to using gzip, but it has the added advantage that tables can be restored selectively. 
+**pg_dump's custom dump format**:  Using the zlib compression library installed, the custom dump format will compress data as it writes it to the output file. This will produce dump file sizes similar to using gzip, but it has the added advantage that tables can be restored selectively. 
 
-Directory Format Backup: this enables faster parallel backup and restore, however the generated directories are very large. 
+**Directory Format Backup:** this enables faster parallel backup and restore, however the generated directories are very large. 
 
-Plain backup: the most flexible method, writing sql commands, it may be required if upgrading Postgresql. Slower than other methods for restoring.
+**Plain backup**: the most flexible method, writing sql commands, it may be required if upgrading Postgresql. Slower than other methods for restoring.
 
 
 If you need to restore your database from a backup (to upgrade PostgreSQL or database failure), you need to run the script:
@@ -37,6 +37,11 @@ to
 and prompts you to copy the backup directory or custom backup or plain backup  from _/xnat-data/xnat/scripts/pg_backup_ to _/xnat-data/pg_backup_
 
 When copied, XNAT will restart, detect the directory and restore the database.
+
+
+
+
+
 
 
 
