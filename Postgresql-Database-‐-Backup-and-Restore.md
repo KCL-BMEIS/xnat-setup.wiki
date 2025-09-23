@@ -6,7 +6,7 @@ The script that makes a backup is located:
 
 _/xnat-data/xnat/scripts/cronjobs/pg_backup.sh_
 
-The configuration file is 
+Edit the configuration file to change the settings with immediate effect. Check results the next day: 
 
 
 _/xnat-data/xnat/scripts/cronjobs/pg_backup.config_
