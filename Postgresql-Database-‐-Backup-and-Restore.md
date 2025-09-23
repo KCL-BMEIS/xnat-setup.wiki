@@ -6,12 +6,12 @@ The script that makes a backup is located:
 
 _/xnat-data/xnat/scripts/cronjobs/pg_backup.sh_
 
-Edit the configuration file to change the settings with immediate effect. Check results the next day: 
+Edit the configuration file to change the settings with immediate effect: 
 
 
 _/xnat-data/xnat/scripts/cronjobs/pg_backup.config_
 
-The default configuration create a directory-format backup to:
+Run the_ pg_backup.sh_ to ensure the changes are implemented correctly. The default configuration create a directory-format backup to:
 
 _/xnat-data/xnat/scripts/pg_backup_
 
@@ -38,7 +38,7 @@ to
 
 /xnat-data/postgresql_backup/postgres-data
 
-and prompts you to copy the backup directory or custom backup or plain backup  from _/xnat-data/xnat/scripts/pg_backup_ to _/xnat-data/pg_backup_
+and prompts you to copy the backup directory (xnat) or custom backup (xnat.custom) or plain backup (xnat.sql.gz)   from _/xnat-data/xnat/scripts/pg_backup_ to _/xnat-data/pg_backup_
 
 When copied, XNAT will restart, detect the directory and restore the database.
 
