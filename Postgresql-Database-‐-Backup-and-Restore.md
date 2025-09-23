@@ -1,3 +1,5 @@
+## Configure Backup
+
 The PostgreSQL database is backup up nightly from a cronjob.
 
 The script that makes a backup is located:
@@ -37,6 +39,8 @@ to
 and prompts you to copy the backup directory or custom backup or plain backup  from _/xnat-data/xnat/scripts/pg_backup_ to _/xnat-data/pg_backup_
 
 When copied, XNAT will restart, detect the directory and restore the database.
+
+## To Restore from Backup:
 
 
 
