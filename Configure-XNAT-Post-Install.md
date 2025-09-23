@@ -66,7 +66,8 @@ The dockerfile-add-ldap file adds the authenticator properties file inside the c
 
 ## Configure Postgresql Database Backup
 
-A nightly backup of the database is made. Read [Restoring PostgreSQL Database from a Backup](Restoring-Postgresql-Database-from-Backup) for setting the format of the postgresql database and how many backups to keep.
+A nightly backup of the database is made. Read 
+[Backup and Restoring PostgreSQL Database](Postgresql-Database-‐-Backup-and-Restore) for setting the format of the postgresql database and how many backups to keep.
 
 ## Adding External Storage:
 
