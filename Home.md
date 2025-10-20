@@ -10,7 +10,7 @@ An overview of software installed and the file structure can be found [here](XNA
 
 Full documentation and details about XNAT can be found here: https://www.xnat.org
 
-This originated for the DASHER project but has since taken some guidance from the official xnat docker compose project: https://github.com/NrgXnat/xnat-docker-compose. 
+This originated for the [DASHER](https://github.com/KCL-BMEIS/DASHER) project but has since taken some guidance from the official xnat docker compose project: https://github.com/NrgXnat/xnat-docker-compose. 
 
 
 
