@@ -18,7 +18,7 @@ This originated for the [DASHER](https://github.com/KCL-BMEIS/DASHER) project bu
 
 ## Requirements:
 
-* OS: Linux. Mac is possible with adjustments but untested. 
+* OS: Linux. Mac is possible with adjustments but not regularly tested. It might be possible to run via WSL on windows, but untested
 * Docker: [Docker Installation Instructions](https://docs.docker.com/install/)
 
 ## Definitions:
