@@ -8,6 +8,14 @@ XNAT setup contains many scripts and tools to ensure an easily maintainable XNAT
 
 An overview of software installed and the file structure can be found [here](XNAT-Installation-Overview)
 
+Full documentation and details about XNAT can be found here: https://www.xnat.org
+
+This originated for the DASHER project but has since taken some guidance from the official xnat docker compose project: https://github.com/NrgXnat/xnat-docker-compose. 
+
+
+
+
+
 ## Requirements:
 
 * OS: Linux. Mac is possible using Docker. 
