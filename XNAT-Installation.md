@@ -7,7 +7,7 @@ An overview of software installed and the file structure can be found [here](XNA
 
 ## Requirements:
 
-* OS: Linux - recommend Ubuntu 24.04. Mac is possible using Docker. 
+* OS: Linux. Mac is possible using Docker with some adjustments. Windows with WSL might be possible although untested. 
 * Docker Engine - [Docker Installation Instructions](https://docs.docker.com/engine/)
 
 ## Definitions:
