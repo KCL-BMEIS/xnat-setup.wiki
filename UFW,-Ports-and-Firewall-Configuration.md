@@ -1,16 +1,16 @@
-The firewall of the server must be set. Linux uses *iptables* to configure the firewall. *UFW* is a tool to make configuring iptables a lot easier, with simple commands. By default, all ports are closed by UFW. 
+**Firewalls may be already configured by your IT team, especially if running XNAT within a VM.** However, if not, the firewall of the server must be set. Linux uses *iptables* to configure the firewall. *UFW* is a tool to make configuring iptables a lot easier, with simple commands. By default, all ports are closed by UFW. 
 
-The relavent default ports for XNAT are:
+The relevant default ports for XNAT are:
 
 ```
 http - port 80
 https - port 443
 ssh - port 22
-DICOM protocol - ports 104 / 8104
+DICOM protocol - ports 104
 ```
 
 
-If you are running XNAT inside a Docker container, install ufw on the host computer 
+If you are running XNAT inside a Docker container, install ufw on the host computer.
 
 ```
 ubuntu/debian: sudo apt-get install ufw
