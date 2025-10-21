@@ -1,4 +1,4 @@
-**Firewalls may be already configured by your IT team, especially if running XNAT within a VM.** However, if not, the firewall of the server must be set. Linux uses *iptables* to configure the firewall. *UFW* is a tool to make configuring iptables a lot easier, with simple commands. By default, all ports are closed by UFW. 
+**Firewalls may be already configured by your IT team, especially if running XNAT within a VM.** However, if not, the firewall of the server must be set.  Linux uses *iptables* to configure the firewall. *UFW* is a tool to make configuring iptables a lot easier, with simple commands. By default, all ports are closed by UFW. 
 
 The relevant default ports for XNAT are:
 
@@ -51,5 +51,14 @@ To recive DICOM on port 104, you can change it to:
 DICOM images sent via port 104 from PACS will be redirected to port 8104 inside the Docker container.
 
 You can add or remap ports to an existing XNAT. When you build XNAT a copy of the docker-compose-stack.yml file is made and renamed *docker-compose.yml*. You can make changes to this new file on an existing XNAT and [restart XNAT as per the *maintenance* page](Maintenance-Docker). 
+
+For example, you may want to open port 105 to reciver DICOM data via another DICOM receiver - for example, to receiver data requested using the DQR plugin. For this you'd need to open port 105 on the host server and add to docker-compose.yml
+
+```
+       ports:
+        - "104:8104"
+        - "105:8105"
+
+```
 
 **Next step:** [Install XNAT](XNAT-Installation)
