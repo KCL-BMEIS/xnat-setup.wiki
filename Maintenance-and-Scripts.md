@@ -17,7 +17,7 @@ Cronjobs inside the containers updates software inside, although updating/repull
 If you are just repulling the base images for updates: 
 
 
-_cd ./Linux && sudo ./update_images.sh _
+`cd ./Linux && sudo ./update_images.sh`
  
 
 Warning: this will restart XNAT. 
