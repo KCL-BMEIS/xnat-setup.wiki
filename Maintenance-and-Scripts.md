@@ -24,9 +24,9 @@ Warning: this will restart XNAT.
 
 Before updating, you can edit the respective docker files located: 
 
-`    ./xnat-setup/nginx/dockerfile `
+   ./xnat-setup/nginx/dockerfile 
 
-    `./xnat-setup/postgres/Dockerfile `
+    ./xnat-setup/postgres/Dockerfile 
 
 Check for space occasionally, to ensure that your disk is not filling up. Cronjobs run that remove old files, but as the database increases in size, space may run low.  
 
