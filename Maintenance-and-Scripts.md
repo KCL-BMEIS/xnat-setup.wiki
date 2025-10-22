@@ -4,7 +4,7 @@
 * [Troubleshooting - Post Install](Troubleshooting-Common-Issues)
 
 
-## Regular Checks
+## Routine Checks
 
 Ensure the host software is regularly updated: 
 
