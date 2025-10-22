@@ -3,6 +3,44 @@
 * [Installation](XNAT-Installation)
 * [Troubleshooting - Post Install](Troubleshooting-Common-Issues)
 
+
+## Regular Checks
+
+Ensure the host software is regularly updated: 
+
+
+`sudo apt update && sudo apt upgrade `
+
+
+Cronjobs inside the containers updates software inside, although updating/repulling the base image occasionally recommended. 
+
+If you are just repulling the base images for updates: 
+
+
+_cd ./Linux && sudo ./update_images.sh _
+ 
+
+Warning: this will restart XNAT. 
+
+Before updating, you can edit the respective docker files located: 
+
+`    ./xnat-setup/nginx/dockerfile `
+
+    `./xnat-setup/postgres/Dockerfile `
+
+Check for space occasionally, to ensure that your disk is not filling up. Cronjobs run that remove old files, but as the database increases in size, space may run low.  
+
+Check XNAT for updates to plugins and XNAT itself. Fill in xnat.cfg with the latest xnat version and plugin versions (ensuring the plugin versions are compatible) and run: 
+
+ 
+`cd ./Linux && sudo ./update_xnat_war.sh `
+
+Warning: this will restart XNAT. 
+
+ 
+
+ 
+
 ## Scripts
 
 In the *Linux* directory are the scripts for managing XNAT.
