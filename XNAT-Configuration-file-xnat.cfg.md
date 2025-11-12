@@ -40,11 +40,12 @@ For large databases, you may want to increase this. In addition, large Postgresq
 
 ```
        volumes:
-         # set shared memory limit when using docker compose - default 64mb, too small. Set to what is required above (4GB)
+         # set shared memory limit when using docker compose - default 64mb, too small.
+         # Set to what is required in your shared_memory postgresql settings in xnat.cfg
          - type: tmpfs
            target: /dev/shm
            tmpfs:
-              size: 4096000000
+              size: 1024000000
 
 ```
 
