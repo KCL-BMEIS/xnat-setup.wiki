@@ -73,5 +73,5 @@ If this does not solve the issue:
 
 `sudo ./restart.sh`
 
-If this still does not resolve the issue, check the *tomcat_log* and *nginx_log* files.  Check for possible issues with the server - space remaining, etc.
+If this still does not resolve the issue, check the *tomcat_log* and *nginx_log* files. Check the docker container logs, useful for containers that crash immediately.  Check for possible issues with the server - space remaining, etc.
 
