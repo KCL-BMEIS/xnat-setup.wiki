@@ -35,7 +35,7 @@ You can edit docker-compose-stack.yml to change the default resources that are r
               memory: 4000M
 
 ```
-**Due to a recent security update, this approach is currently not working. A new approach will be posted soon... **
+
 
 For large databases, you may want to increase this. In addition, large Postgresql databases will fail in docker unless the _shared memory_ is increased from the default. This has been added to docker-compose-stack.yml as a mounted volume:
 
@@ -49,6 +49,7 @@ For large databases, you may want to increase this. In addition, large Postgresq
               size: 1024000000
 
 ```
+**Due to a recent security update, this approach is currently not working. A new approach will be posted soon... **
 
 When you build XNAT a copy of the docker-compose-stack.yml is made and renamed *docker-compose.yml*. You can make changes to this new file on an existing XNAT and [restart XNAT as per the *maintenance* page](Maintenance-Docker).
 
