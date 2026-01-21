@@ -43,6 +43,7 @@ Under postgres section, add a volume:
 
 `- shm:/dev/shm`
 
+And add this at the end of the file:
 ```
 volumes:
   shm:
