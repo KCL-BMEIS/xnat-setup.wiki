@@ -10,6 +10,8 @@ The xnat.cfg file is in 4 separate sections. XNAT, NGINX, TOMCAT and POSTGRESQL.
 
 **Optimise:**
 
+IMPORTANT, a recent update to docker has BROKEN the shared memory - this is a required fix:
+
 The xnat.cfg file contains all the parameters to optimise for memory and CPU cores allocated to XNAT and each of it's components. If you are running processes on the server, you must leave sufficient resources for these. To determine your system resources:
 
 ```
