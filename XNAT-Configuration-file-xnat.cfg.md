@@ -41,7 +41,7 @@ For large databases, you may want to increase this. In addition, large Postgresq
 
 Under postgres section, add a volume: 
 
-- shm:/dev/shm
+`- shm:/dev/shm`
 
 ```
 volumes:
