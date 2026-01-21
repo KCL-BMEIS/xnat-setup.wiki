@@ -39,17 +39,21 @@ You can edit docker-compose-stack.yml to change the default resources that are r
 
 For large databases, you may want to increase this. In addition, large Postgresql databases will fail in docker unless the _shared memory_ is increased from the default. This has been added to docker-compose-stack.yml as a mounted volume:
 
-```
-       volumes:
-         # set shared memory limit when using docker compose - default 64mb, too small.
-         # Set to what is required in your shared_memory postgresql settings in xnat.cfg
-         - type: tmpfs
-           target: /dev/shm
-           tmpfs:
-              size: 1024000000
+Under postgres section, add a volume: 
+
+- shm:/dev/shm
 
 ```
-**Due to a recent security update, this approach is currently not working. A new approach will be posted soon...**
+volumes:
+  shm:
+    driver: local
+    driver_opts:
+      type: tmpfs
+      device: tmpfs
+      o: "size=4g,mode=1777"
+
+```
+
 
 When you build XNAT a copy of the docker-compose-stack.yml is made and renamed *docker-compose.yml*. You can make changes to this new file on an existing XNAT and [restart XNAT as per the *maintenance* page](Maintenance-Docker).
 
