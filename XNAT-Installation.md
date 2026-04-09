@@ -1,4 +1,15 @@
 ## Overview:
+9April26: 
+**Please read bug in XNAT forum, edit tomcat Dockerfile before running:
+
+https://groups.google.com/g/xnat_discussion/c/AsSStQnyYm8**
+
+**FROM tomcat:9.0-jdk8-temurin-noble**
+
+**To this:**
+
+**FROM tomcat:9.0.115-jdk8-temurin-noble**
+
 
 The xnat-setup scripts installs all the necessary software and file structures required for an XNAT server. This installs a complete XNAT server within a Docker service. A docker container is similar to a Virtual Machine, therefore it does not affect the host computer and agnostic to the operating system of the host computer. 
 
