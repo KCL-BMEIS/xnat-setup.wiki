@@ -10,7 +10,7 @@ The xnat.cfg file is in 4 separate sections. XNAT, NGINX, TOMCAT and POSTGRESQL.
 
 **Optimise:**
 
-IMPORTANT, a recent update to docker has BROKEN the shared memory - this is a required fix:
+
 
 The xnat.cfg file contains all the parameters to optimise for memory and CPU cores allocated to XNAT and each of it's components. If you are running processes on the server, you must leave sufficient resources for these. To determine your system resources:
 
@@ -26,6 +26,8 @@ https://pgtune.leopard.in.ua/#/
 Select *postgresql V16*, *Linux*, *Web Application* and click on the *Generate* button. Select at least 100 *max connections*. Copy and paste the contents of *postgresql.conf* tab into xnat.cfg, replacing the default values.
 
 You may want to increase Tomcat resource, for example *Xms=1024, Xmx=4096*. You can do this in the *xnat.cfg* files.
+
+
 
 You can edit docker-compose-stack.yml to change the default resources that are reserved for PostgreSQL. 
 
@@ -56,6 +58,7 @@ volumes:
       o: "size=4g,mode=1777"
 
 ```
+**IMPORTANT, a recent update to docker has BROKEN the shared memory - above is the corect version, if you are using an older version chnage your docker-compose.yml file.**
 
 
 When you build XNAT a copy of the docker-compose-stack.yml is made and renamed *docker-compose.yml*. You can make changes to this new file on an existing XNAT and [restart XNAT as per the *maintenance* page](Maintenance-Docker).
