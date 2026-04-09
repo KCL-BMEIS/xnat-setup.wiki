@@ -2,7 +2,7 @@
 
 
 
-**9April26: Please read bug in XNAT forum, edit tomcat Dockerfile before running:
+** 9April26: Please read bug in XNAT forum, edit tomcat Dockerfile before running:
 
 https://groups.google.com/g/xnat_discussion/c/AsSStQnyYm8**
 
