@@ -4,7 +4,7 @@
 
 **9April26: Please read bug in XNAT forum, edit tomcat Dockerfile before running:**
 
-https://groups.google.com/g/xnat_discussion/c/AsSStQnyYm8**
+https://groups.google.com/g/xnat_discussion/c/AsSStQnyYm8
 
 **FROM tomcat:9.0-jdk8-temurin-noble**
 
