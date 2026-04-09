@@ -4,10 +4,10 @@
 
 
 
-**9April26: Expecting XNAT 1.10 major update soon (testing dev version). Wait....
+**9April26: Expecting XNAT 1.10 major update soon (testing dev version). Wait....**
 
 
-Please read bug in XNAT forum, edit tomcat Dockerfile before running:**
+**Please read bug in XNAT forum, edit tomcat Dockerfile before running:**
 
 https://groups.google.com/g/xnat_discussion/c/AsSStQnyYm8
 
