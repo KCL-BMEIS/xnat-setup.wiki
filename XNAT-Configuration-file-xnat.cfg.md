@@ -40,6 +40,7 @@ You can edit docker-compose-stack.yml to change the default resources that are r
 
 ```
 
+**IMPORTANT, a recent update to docker has BROKEN the previous shared memory settings - the following is the correct version, if you are using an older version change your docker-compose.yml file.**
 
 For large databases, you may want to increase this. In addition, large Postgresql databases will fail in docker unless the _shared memory_ is increased from the default. This has been added to docker-compose-stack.yml as a mounted volume:
 
@@ -58,7 +59,6 @@ volumes:
       o: "size=4g,mode=1777"
 
 ```
-**IMPORTANT, a recent update to docker has BROKEN the shared memory - above is the corect version, if you are using an older version chnage your docker-compose.yml file.**
 
 
 When you build XNAT a copy of the docker-compose-stack.yml is made and renamed *docker-compose.yml*. You can make changes to this new file on an existing XNAT and [restart XNAT as per the *maintenance* page](Maintenance-Docker).
