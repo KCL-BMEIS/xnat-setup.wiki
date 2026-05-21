@@ -138,11 +138,10 @@ Then run:
 
 ## Installing Plugins on an Existing XNAT
 
-Place the new plugins in your [path-to]/xnat-setup/plugins folder of your install directory and run:
+This will restart XNAT. Place the new plugins in your [path-to]/xnat-setup/plugins folder of your install directory and run as sudo:
 
-`[path-to]/xnat-setup/Linux/restart_tomcat.sh`
+`cd [path-to]/xnat-setup/Linux/ && ./restart.sh`
 
-New plugins will be copied to the Docker container when tomcat is restarted.
 
 ## Adding External Storage
 
