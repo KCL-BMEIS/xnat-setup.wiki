@@ -3,7 +3,7 @@
 
 ## Automatic Upgrade of xnat-setup:
 
-This is for upgrading the xnat-setup repo etc. It is only for major updtaes. For XNAT 1.9x -> 1.10, this is required.
+This is for upgrading the xnat-setup repo etc. It is only for major updates. For XNAT 1.9x -> 1.10, this is required.
 
 Warning: This will stop your current server. **Backup everything!** Please read the troubleshooting pages if you encounter and error, specifically database errors.
 
