@@ -58,6 +58,30 @@ In the *Linux* directory are the scripts for managing XNAT.
 
 *./update_images* - this updates XNAT the base images of postgresql and nginx. It restarts XNAT.
 
+## save/backup XNAT:
+
+This makes a backup of EVERYTHING. If you do not want the archive zipped and backed up (which is likely if it is large), edit the script first.
+
+A directory path/to/xnat-setup/Linux/backup is created. 
+
+The script performs a pg_dump within the container, and cleans the image of excess log files etc before saving it. It saves the containers as images in the backup directory.
+
+/xnat-data/postgresql is backed up
+/xnat-data/xnat is backed up. If you do not wish the archive/build/cache directories to be backed up, or edit the script beforehand. 
+
+`cd [path_to]/xnat-setup/Linux/`
+
+`sudo ./save_and_restore.sh save`
+
+To restore XNAT from the backup directory:
+
+First create a docker secret on the new server if it does not exist. This contains the password for the Postgresql server. To create type:
+
+echo "[POSTGRESQL PASSWORD]" | docker secret create pgpass -
+
+replacing [POSTGRESQL PASSWORD] with the actual password. The run:
+
+sudo ./save_and_restore.sh restore
 
 
  ## Installing Site Monitor Script:
