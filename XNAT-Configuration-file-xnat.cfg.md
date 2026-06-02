@@ -65,7 +65,7 @@ When you build XNAT a copy of the docker-compose-stack.yml is made and renamed *
 
 **Large Batch Processing:**
 
-If you are running large batch processing, you will need to ensure the postgresql *max*connections* setting is sufficiently high for the maximum number number of parallel processes (>100?). XNAT will run in *swarm* mode, as is the XNAT docker container service. This means that any *memory-resource* limits set in the XNAT containers will work along with XNAT. 
+If you are running large batch processing, you will need to ensure the postgresql *max*connections* setting is sufficiently high for the maximum number number of parallel processes (>100?). XNAT will run in *swarm* mode, as is the XNAT docker container service. If you are running on the same server (not recommended),  any *memory-resource* limits set in the XNAT containers will work along with XNAT. 
 
 In addition, each container generates a new unique connection. If running many hundreds of containers per hour, you will need to adjust the *Maximum Concurrent Sessions* allowed in the XNAT Administer Menu (Site Administration/Security).
 
