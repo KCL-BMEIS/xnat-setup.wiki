@@ -66,8 +66,9 @@ A directory path/to/xnat-setup/Linux/backup is created.
 
 The script performs a pg_dump within the container, and cleans the image of excess log files etc before saving it. It saves the containers as images in the backup directory.
 
-/xnat-data/postgresql is backed up
-/xnat-data/xnat is backed up. If you do not wish the archive/build/cache directories to be backed up, or edit the script beforehand. 
+_/xnat-data/postgresql_ is backed up
+
+_/xnat-data/xnat_ is backed up. If you do not wish the archive/build/cache directories to be backed up, or edit the script beforehand. 
 
 `cd [path_to]/xnat-setup/Linux/`
 
