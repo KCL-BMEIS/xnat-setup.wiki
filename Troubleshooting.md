@@ -26,6 +26,10 @@ Docker Container logs can be found:
 
 `/var/lib/docker/containers`
 
+Or more easily type:
+
+docker container logs [container id]
+
 XNAT logfiles are located in:
 
 `[STORAGE PATH]/xnat/tomcat_log`
