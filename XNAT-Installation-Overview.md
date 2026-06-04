@@ -9,7 +9,7 @@ XNAT is a Java web application, written in Java. Apache Tomcat is an open-source
 
 Using this xnat-setup script, XNAT is deployed as a docker stack. 3 docker containers run together in a network. The three base images are:
 
-* Tomcat/JDK  - Tomcat version 9 latest - Docker image: [tomcat:9-jdk8-temurin-noble](https://hub.docker.com/_/tomcat)
+* Tomcat/JDK  - Tomcat version 9 / JDK 21 - Docker image: [tomcat:9.0.115-jdk21-temurin-noble](https://hub.docker.com/_/tomcat)
 
 * Postgresql - Version: 16 - Docker image: [postgres:16](https://hub.docker.com/_/postgres)
 
@@ -42,7 +42,7 @@ This is DISABLED by default. If running inside Docker, install UFW on your host 
 
 **File system:**
 
-As these are virtual machines, their filesystems are also virtual. Certain directories are *mapped* to the *host* server. The location of the host filesystem mount points can be configured in the *xnat.cfg* file. 
+As these are virtual machines, their filesystems are also virtual. Certain directories are *mapped* to the *host* server. All the mount directories are contained within */xnat-data*. This is configured within the *xnat.cfg* file. Highly recommend to stay with the default at present.
 
 ```
 Postgresql:
