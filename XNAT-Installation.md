@@ -2,17 +2,6 @@
 
 
 
-**9April26: Please read bug in XNAT forum, edit tomcat Dockerfile before running:**
-
-https://groups.google.com/g/xnat_discussion/c/AsSStQnyYm8
-
-**FROM tomcat:9.0-jdk8-temurin-noble**
-
-**To this:**
-
-**FROM tomcat:9.0.115-jdk8-temurin-noble**
-
-
 The xnat-setup scripts installs all the necessary software and file structures required for an XNAT server. This installs a complete XNAT server within a Docker service. A docker container is similar to a Virtual Machine, therefore it does not affect the host computer and agnostic to the operating system of the host computer. 
 
 An overview of software installed and the file structure can be found [here](XNAT-Installation-Overview)
@@ -20,8 +9,8 @@ An overview of software installed and the file structure can be found [here](XNA
 
 ## Requirements:
 
-* OS: Linux. Mac is possible using Docker with some adjustments. Windows with WSL might be possible although untested. 
-* Docker Engine - [Docker Installation Instructions](https://docs.docker.com/engine/)
+* OS: Linux. Mac is possible using Docker with some adjustments. Windows with WSL might be possible although completely untested. 
+* Docker Engine - [Docker Installation Instructions](https://docs.docker.com/engine/). Not Docker Desktop.
 
 ## Definitions:
 
@@ -63,13 +52,13 @@ cd xnat-setup
 
 **Place optional plugins in /plugins folder**
 
-The most common plugins are configured in *xnat.cfg* configuration file and downloaded during installation. However, any plugins not available via the *xnat.cfg* file need to be placed in the *plugins* folder. Plugins can also be installed once XNAT is installed.
+The most common plugins are configured in *xnat.cfg* configuration file and downloaded during installation - you do not have to manually download unless an error message appears during installation. However, any plugins not available via the *xnat.cfg* file need to be placed in the *plugins* folder. Plugins can also easily be installed once XNAT is installed.
 
 **Copy your SSL certificates into the /cert folder.**
 
 For a secure webserver, you must have SSL certificates. These must be placed in the */certs* folder and the names inserted into the *xnat.cfg* file.
 
-Self-signed SSL certificates can be generated using the script:
+For testing (optional), self-signed SSL certificates can be generated using the script:
 
 ```
 cd certs
@@ -88,7 +77,7 @@ If you want to install a logo in *.png* format, name it *logo.png* and place in 
 
 **Configure Firewall:**
 
-Read [*this*](UFW,-Ports-and-Firewall-Configuration) to configure your firewall.
+Only if you need to configure the firewall yourself (in most cases your IT team will manage this) - read [*this*](UFW,-Ports-and-Firewall-Configuration) to configure your firewall.
 
 
 **Optimise and Fill in the Configuration file, xnat.cfg:**
@@ -118,7 +107,7 @@ A directory */xnat-data* containing the archive, database and log files is creat
 
 **Adding External Storage:**
 
-If you are using external storage to store your images, use the default settings for *xnat_archive* (*/xnat-data/xnat*) and then follow the steps in [maintenance page](Maintenance-and-Scripts) to add external storage.
+If you are using external storage to store your images, use the default settings for *xnat_data* (*/xnat-data*) and then follow the steps in [maintenance page](Maintenance-and-Scripts) to add external storage to the mount points.
 
 **Configure XNAT post-install:**
 
@@ -129,6 +118,6 @@ You must take steps to finish configuring the various components of XNAT when yo
 
 The *docker_setup* script works on macOS, however you must remove any *volumes* from the *docker-compose* files beforehand. This is because of some macOS folder permissions error, preventing the folder being mounted (shared between the Host computer and the Docker container). This is NOT guaranteed to work.
 
-The script may work under Windows using WSL. Again, this has NOT been tested. 
+The script may work under Windows using WSL. Again, this has NOT been tested. Do not use Docker Desktop.
 
 
