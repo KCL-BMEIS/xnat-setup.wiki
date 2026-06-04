@@ -28,7 +28,7 @@ Docker Container logs can be found:
 
 Or more easily type:
 
-docker container logs [container id]
+`docker container logs [container id]`
 
 XNAT logfiles are located in:
 
