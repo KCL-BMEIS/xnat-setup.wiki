@@ -5,11 +5,13 @@
 
 The xnat-setup repo contains seperate folders for each container. in addition:
 
-* /path/to/xnat-setup/Linux:  This contains all the maintenance scripts. For example, build.sh, restart.sh, update_xnar_war.sh
-* /path/to/xnat-setup/[nginx/postgres/xnat]: These are the files used to construct the docker images. 
-* /path/to/xnat-setup/plugins: This contains all the XNAT plugins. Some, listed in xnat.cfg, are automatically downloaded and installed during the build process or when restarting. Other plugins can be manually placed in the folder before building or restarting. 
-* /path/to/xnat-setup/certs: place all your SSL certificates here before building.
-* /path/to/xnat-setup/scripts: This cotnains all the scripts that run within the XNAT docker container. In addition there's optional cronjobs that can be run on the host server. 
+* _/path/to/xnat-setup/Linux:_  This contains all the maintenance scripts. For example, build.sh, restart.sh, update_xnar_war.sh
+* _/path/to/xnat-setup/[nginx/postgres/xnat]_: These are the files used to construct the docker images. 
+* _/path/to/xnat-setup/plugins:_ This contains all the XNAT plugins. Some, listed in xnat.cfg, are automatically downloaded and installed during the build process or when restarting. Other plugins can be manually placed in the folder before building or restarting. 
+* _/path/to/xnat-setup/certs_: place all your SSL certificates here before building.
+* _/path/to/xnat-setup/scripts:_ This cotnains all the scripts that run within the XNAT docker container. In addition there's optional cronjobs that can be run on the host server. 
+
+When XNAT is built, it creates a directory _/xnat-data_ which contains all the container mount points - including the database and archive. 
 
 XNAT is a Java web application, written in Java. Apache Tomcat is an open-source server for dynamic Java web applications.  XNAT relies on Java, Apache Tomcat 9, Postgresql and Nginx.
 
@@ -22,7 +24,6 @@ Using this xnat-setup script, XNAT is deployed as a docker stack. 3 docker conta
 * [nginx:stable-alpine](https://hub.docker.com/_/nginx)
 
 During the build process, the latest versions of these images are pulled from [*https://hub.docker.com/*](https://hub.docker.com/) and new Docker *images* are created and run as *docker containers* as part of a *docker stack*. During the build process, a file *docker-compose.yml* is created that contains the resources and information regarding the 3 containers that run based on the images created.  
-
 
 During the build process, XNAT is downloaded as a *.war* file, for example xnat.war. This is a compressed file containing the web application. This is placed in the folder inside of the tomcat:
 
