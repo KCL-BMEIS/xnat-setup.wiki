@@ -1,9 +1,15 @@
 * [Home](Home)
 * [Installation](XNAT-Installation)
 
-## Automatic Upgrade of xnat-setup:
+## Upgrade of xnat-setup:
 
-This is for upgrading the xnat-setup repo etc. It is only for major updates. For XNAT 1.9x -> 1.10, this is required.
+**For XNAT 1.9x -> 1.10, this is required.**
+
+Note, with XNAT 1.10, the xnat.cfg file has changed to include *xnat-data=* to replace xnat-home, archive, postgresql mount points. 
+
+This is for upgrading the xnat-setup repo etc. It is only for major updates. 
+
+
 
 Warning: This will stop your current server. **Backup everything!** Please read the troubleshooting pages if you encounter and error, specifically database errors.
 
