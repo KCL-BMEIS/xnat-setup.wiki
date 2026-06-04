@@ -11,7 +11,6 @@ The xnat.cfg file is in 4 separate sections. XNAT, NGINX, TOMCAT and POSTGRESQL.
 **Optimise:**
 
 
-
 The xnat.cfg file contains all the parameters to optimise for memory and CPU cores allocated to XNAT and each of it's components. If you are running processes on the server, you must leave sufficient resources for these. To determine your system resources:
 
 ```
@@ -40,7 +39,6 @@ You can edit docker-compose-stack.yml to change the default resources that are r
 
 ```
 
-**IMPORTANT, a recent update to docker has BROKEN the previous shared memory settings - the following is the correct version, if you are using an older version change your docker-compose.yml file.**
 
 For large databases, you may want to increase this. In addition, large Postgresql databases will fail in docker unless the _shared memory_ is increased from the default. This has been added to docker-compose-stack.yml as a mounted volume:
 
@@ -56,7 +54,7 @@ volumes:
     driver_opts:
       type: tmpfs
       device: tmpfs
-      o: "size=4g,mode=1777"
+      o: "size=1g,mode=1777"
 
 ```
 
@@ -96,6 +94,8 @@ You can also adjust the Max Concurrent Finalizing Jobs in the Plugin Settings/Ed
 
 *psql_pwd =* The password for the postgresql database. This needs to be complex.
 
+*xnat-data =* The directory containing all the docker mount points. If you plan to use network storage, follow post-install instructions and leave this as /xnat-data.
+
 **SSL CONFIG:**
 
 *ssl* = Whether SSL certificates will be used.
@@ -133,7 +133,7 @@ These change the postgresql settings. The website https://pgtune.leopard.in.ua/#
 
 **XNAT VERSION:**
 
-*xnat_version*=1.8.5.1
+*xnat_version*=1.10.0
 
 **XNAT PLUGINS:**
 
@@ -153,7 +153,7 @@ Install plugins - set as true/false
 
 **plugin_versions:**
 
-Which versions of the XNAT plugins to install. See the [XNAT Website](https://www.xnat.org/download/) for the lastest versions. You can copy directly the settings generated.
+Which versions of the XNAT plugins to install. See the [XNAT Website](https://www.xnat.org/download/) for the latest versions. You can copy directly the settings generated.
 
 *ohif_viewer_version*=3.3.0
 
