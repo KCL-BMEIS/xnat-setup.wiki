@@ -3,19 +3,9 @@
 ## Overview:
 
 
+**Updates 4June26: XNAT 1.10, branch 2-jdk21. Highly recommended. Minor code cleanup/improvements ongoing but works**
 
-**9April26: Expecting XNAT 1.10 major update soon (testing dev version). Wait....**
-
-
-**Please read bug in XNAT forum, edit tomcat Dockerfile before running:**
-
-https://groups.google.com/g/xnat_discussion/c/AsSStQnyYm8
-
-**FROM tomcat:9.0-jdk8-temurin-noble**
-
-**To this:**
-
-**FROM tomcat:9.0.115-jdk8-temurin-noble**
+The wiki is in the process of being updated but it may take some time. Please report any bugs/mistakes. 
 
 
 
@@ -30,12 +20,9 @@ Full documentation and details about XNAT can be found here: https://www.xnat.or
 This originated for the [DASHER](https://github.com/KCL-BMEIS/DASHER) project but has since taken some guidance from the official xnat docker compose project: https://github.com/NrgXnat/xnat-docker-compose. 
 
 
-
-
-
 ## Requirements:
 
-* OS: Linux. Mac is possible with adjustments but not regularly tested. It might be possible to run via WSL on windows, but untested
+* OS: Linux. Mac is possible with adjustments but not regularly tested. It might be possible to run via WSL on windows, but untested.
 * Docker: [[Docker Installation Instructions](https://docs.docker.com/engine/install/ubuntu/)
 
 ## Definitions:
