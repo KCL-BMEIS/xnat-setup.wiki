@@ -19,11 +19,21 @@ Full documentation and details about XNAT can be found here: https://www.xnat.or
 
 This originated for the [DASHER](https://github.com/KCL-BMEIS/DASHER) project but has since taken some guidance from the official xnat docker compose project: https://github.com/NrgXnat/xnat-docker-compose. 
 
+## Features:
+
+XNAT-setup has developed to automate most of the maintenance required and to simplify all major updates. 
+
+* Simple to install and deploy. Fill in the config file and build.
+* Automated maintenance: pg_dump, cleaning logs, monitoring site, log rotation.
+* Automatic session importer: DICOMs placed in /xnat-data/import_data_folder will be automatically imported.
+* Easy scripts to backup/restore/update everything.
+* Easy to configure with ldap/proxy/subnet.
+
 
 ## Requirements:
 
 * OS: Linux. Mac is possible with adjustments but not regularly tested. It might be possible to run via WSL on windows, but untested.
-* Docker: [[Docker Installation Instructions](https://docs.docker.com/engine/install/ubuntu/)
+* Docker Engine: [[Docker Installation Instructions](https://docs.docker.com/engine/install/ubuntu/)
 
 ## Definitions:
 
