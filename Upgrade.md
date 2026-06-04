@@ -24,7 +24,7 @@ sudo ./save_and_restore.sh save
 - Do not stop your current XNAT - settings are extracted from the existing XNAT and it needs to be running.
 - Download the latest version of *xnat-setup*.
 - Fill in the *xnat.cfg* file, based on your old *xnat.cfg* file, but enter the lastest XNAT version and compatible plugins.  **The Postgresql Password (*psql_pwd*) is taken from the running XNAT container, not xnat.cfg - you can leave this empty**
-- Make any custom changes to the _docker-compose-stack.yml_ file (ports, cpu/memory, any additional custom mounts) - this should be similar to the _docker-compose.yml_ file of your old installation, . 
+- Make any custom changes to the _docker-compose-stack.yml_ file (ports, cpu/memory, any additional custom mounts) - this should be similar to the _docker-compose.yml_ file of your old installation. Do not change shared_memory / shm parts of the new docker-compose-stack.yml file.  
 - Make sure your plugins that are not listed in *xnat.cfg* are copied over to the new *./plugins directory*.
 - run: 
 
