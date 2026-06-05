@@ -14,8 +14,7 @@ This is for upgrading the xnat-setup repo etc. It is only for major updates.
 Warning: This will stop your current server. **Backup everything!** Please read the troubleshooting pages if you encounter and error, specifically database errors.
 
 - Rename your *xnat-setup* directory to *xnat-setup-backup*.
-- Backup using the [save and restore](Maintenance-and-Scripts) script in the *Linux* directory. This will create a directory */path/to/xnat-setup/Linux/backup* with all your current images and data.
-- **WARNING - this copies and compresses the entire archive - use with caution or edit the script before using**. If you do not want to backup the entire archive comment out the line: tar *-zcvf ./backup/xnat_home.tar.gz -C $xnat_home .*.
+- Backup using the [save and restore](Maintenance-and-Scripts) script in the *Linux* directory. This will create a directory */path/to/xnat-setup/Linux/backup* with all your current images and data. **WARNING - this copies and compresses the entire archive - use with caution or edit the script before using**. If you do not want to backup the entire archive comment out the line: tar *-zcvf ./backup/xnat_home.tar.gz -C $xnat_home .*.
 - Run:
 ```
 cd Linux
