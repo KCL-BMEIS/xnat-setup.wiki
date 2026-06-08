@@ -114,7 +114,7 @@ These settings are not currently used.
 
 *memory* = 
 
-This is used when performing a postgreql dump or restore in parallel:
+This is used for the Garbage Collector and also when performing a postgreql dump/restore in parallel:
 
 *cpu_cores* =
 
