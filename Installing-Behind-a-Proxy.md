@@ -20,8 +20,8 @@ Add this section to *xnat.cfg*:
 ```
 #proxy
 use_proxy=true
-proxy_url=http://20.20.20.20
-proxy_port=3128
+proxy_url=http://
+proxy_port=xxxx
 ```
 
 **Next step:** [Configure Post-Install](Configure-XNAT-Post-Install)
