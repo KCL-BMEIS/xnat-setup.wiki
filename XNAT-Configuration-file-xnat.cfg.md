@@ -169,7 +169,7 @@ Which versions of the XNAT plugins to install. See the [XNAT Website](https://ww
 
 *jupyter_version*=1.8.8.2
 
-You can specify the docker subnet that docker uses, to avoid clashes with other network devices etc:
+You can specify the docker subnet that docker uses, to avoid clashes with other network devices etc. Recommended for deployment:
 
 *docker_subnet=*
 
