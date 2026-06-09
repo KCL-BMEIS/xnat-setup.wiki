@@ -9,7 +9,7 @@ Note, with XNAT 1.10, the xnat.cfg file has changed to include *xnat-data=* to r
 
 This is for upgrading the xnat-setup repo etc. It is only for major updates. 
 
-
+**Postgresql Alpine: In older versions of xnat-setup postgresql:alpine was used. If you are using a alpine image, then you must replace the contents of ./postgresql/Dockerfile with ./postgresql/Dockerfile-Alpine**
 
 Warning: This will stop your current server. **Backup everything!** Please read the troubleshooting pages if you encounter and error, specifically database errors.
 
