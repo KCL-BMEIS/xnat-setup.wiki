@@ -49,11 +49,10 @@ In ./Linux/LDAP edit the *-provider.properties file(s) with your authenticator s
 
 Run:
 
-    docker build -f Dockerfile-add-ldap -t xnat:ldap .
+    `./build_ldap_image.sh`
 
-Note, if you are not using the default xnat:latest docker image in your docker-compose.yml file, then edit Dockerfile-add-ldap before running the above, using your image as the base image.
 
-Change the docker image used by xnat-web in docker-compose.yml to xnat-ldap and run ./restart.sh
+Follow the instructions given at the end of the script. Change the docker image used by xnat-web in docker-compose.yml and restart XNAT.
 
 In User Auth Settings add additional authenticator, for example:
 
@@ -71,7 +70,7 @@ A nightly backup of the database is made. Read
 
 ## Adding External Storage:
 
-The archive, database and log files are localted int eh */xnat-data* directory as explained the [XNAT Setup Overview](XNAT-Installation-Overview)
+The archive, database and log files are located in the */xnat-data* directory as explained the [XNAT Setup Overview](XNAT-Installation-Overview)
 
 
 To change the location, for example locating the archive data on external storage, read [Maintenance and Scripts](Maintenance-and-Scripts)
