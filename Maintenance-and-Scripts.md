@@ -3,6 +3,16 @@
 * [Installation](XNAT-Installation)
 * [Troubleshooting - Post Install](Troubleshooting-Common-Issues)
 
+## Stopping and Restarting
+
+To stop:
+
+`sudo docker stack rm xnat-stack`
+
+To restart:
+
+`sudo [path-to]/xnat-setup/Linux/restart.sh`
+
 
 ## Routine Checks
 
@@ -102,15 +112,7 @@ Please add the site and email addresses to notify at the top of the script. To i
 *cronjobs.txt* includes the cron command to run hourly.  
 
 
-## Stopping and Restarting
 
-To stop:
-
-`sudo docker stack rm xnat-stack`
-
-To restart:
-
-`sudo [path-to]/xnat-setup/Linux/restart.sh`
 
 ## Changing the Container Configuration (Ports, memory etc)
 
