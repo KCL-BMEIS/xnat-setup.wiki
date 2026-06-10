@@ -61,14 +61,9 @@ Warning: this will restart XNAT.
 
 In the *Linux* directory are the scripts for managing XNAT.
 
-
 *./restart_and_clean.sh*  -  This deletes EVERYTHING and creates a fresh install. It will delete all data and docker containers and images.
 
-
-*./restart_tomcat.sh* - This will restart Tomcat on a running XNAT. This is required for installing new plugins.
-
-
-*./restart.sh* - This will restart the XNAT dfocker containers. This often solves some issues. See [Troubleshooting](Troubleshooting-Common-Issues).
+*./restart.sh* - This will restart the XNAT docker containers. This often solves some issues. See [Troubleshooting](Troubleshooting-Common-Issues). It updates plugins, updates the software inside the containers, triggers postgresql maintenance script and updates postgresql settings. 
 
 *./update_xnat_war.sh* - for just updating the XNAT war file (for minor releases), you can run this. 
 
