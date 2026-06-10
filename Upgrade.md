@@ -1,6 +1,10 @@
 * [Home](Home)
 * [Installation](XNAT-Installation)
 
+
+Plugins and XNAT should be updated regularly. See maintenance for updating the XNAT version or/and plugins.
+
+
 ## Upgrade of xnat-setup:
 
 **For XNAT 1.9x -> 1.10, this is required.**
