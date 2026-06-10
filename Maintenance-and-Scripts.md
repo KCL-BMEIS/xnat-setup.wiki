@@ -8,31 +8,37 @@
 
 Ensure the host software is regularly updated: 
 
-
 `sudo apt update && sudo apt upgrade `
 
+Cronjobs inside the containers updates software inside for the xnat container. 
 
-Cronjobs inside the containers updates software inside, although updating/repulling the base image occasionally recommended. 
+./Linux/restart.sh runs updates within the containers (apt-get for example). It also performs re-index (concurrent) and vacuum of the postgresql database.  
 
-If you are just repulling the base images for updates: 
+
+Although updating/re-pulling the base image occasionally recommended. 
+
+**Warning: this will restart XNAT.** If you are just re-pulling the base images for updates: 
 
 
 `cd ./Linux && sudo ./update_images.sh`
  
 
-Warning: this will restart XNAT. 
-
 Before updating, you can edit the respective docker files located: 
 
    ./xnat-setup/nginx/dockerfile 
 
-   ./xnat-setup/postgres/Dockerfile 
+   ./xnat-setup/postgres/Dockerfile  (Dockerfile-Alpine if using Alpine)
 
-Check for space occasionally, to ensure that your disk is not filling up. Cronjobs run that remove old files, but as the database increases in size, space may run low.  
+Check for space occasionally, to ensure that your disk is not filling up. Cronjobs run that remove old files from within containers, but as the database increases in size, space may run low.  
+
+## Updating plugins and XNAT version
+
+For just updating plugins that are listed in xnat.cfg, change the version in the xnat.cfg. If not listed, then add or replace existing in ./xnat-setup/plugins directory.  Then restart XNAT: 
+
+`cd /path/to/xnat-setup/Linux && sudo ./restart.sh`
 
 Check XNAT for updates to plugins and XNAT itself. Fill in xnat.cfg with the latest xnat version and plugin versions (ensuring the plugin versions are compatible) and run: 
 
- 
 `cd ./Linux && sudo ./update_xnat_war.sh `
 
 Warning: this will restart XNAT. 
