@@ -128,6 +128,9 @@ JVM Heap settings:
 
 
 **POSTGRESQL:**
+
+*use_pg_alpine* = Only set True if upgrading from an old xnat-setup instance/database that uses Alpine as a base image. Else, leave as false. Alpine databases are not compatible with deb-based postgresql images.  
+
 These change the postgresql settings. The website https://pgtune.leopard.in.ua/#/ is useful in determining the optimum settings for your system
 
 
