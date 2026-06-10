@@ -175,6 +175,18 @@ This will restart XNAT. Place the new plugins in your [path-to]/xnat-setup/plugi
 
 `cd [path-to]/xnat-setup/Linux/ && ./restart.sh`
 
+**Adding LDAP Server:**
+
+Instructions can be found in /path/to/xnat-setup/Linux/ldap. Confgure the file:
+
+`ldap-provider.properties`
+
+Run:
+
+`./build_ldap_images.sh`
+
+Follow the instructions printed out, edit docker-compose.yml and restart XNAT.
+
 
 ## Adding External Storage
 
