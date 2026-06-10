@@ -149,10 +149,10 @@ You can use this calculator to optimise for your Postgresql:
 
 https://pgtune.leopard.in.ua/#/
 
-Select *postgresql V12*, *Linux*, *Web Application* and fill in the rest of the fields. Click on the *Generate* button. Copy and paste the contents of *postgresql.conf* tab into xnat.cfg, replacing the default values. The run the script:
+Select *postgresql V16*, *Linux*, *Web Application* and fill in the rest of the fields. Click on the *Generate* button. Copy and paste the contents of *postgresql.conf* tab into xnat.cfg, replacing the default values. Then run the script:
 
-cd postgres
-sudo /set_postgres_db.sh
+cd /path/to/xnat-setup/postgres
+sudo ./set_postgres_db.sh
 
 This will change the Postgresql settings and save the running container as an image, replacing the existing postgres-xnat docker image.
 
