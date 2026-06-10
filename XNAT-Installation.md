@@ -97,11 +97,14 @@ cd Linux
 sudo ./build.sh
 ```
 
+If any plugins could not be automatically downloaded (links can change and so might be out of date), warning messages will appear below:
+
+``################### Warning messages: ``
+
 XNAT will be ready and accessible on a web-browser when you see:
 
   `Starting import script. XNAT is ready to use`
 
-You can stop the script using *Ctrl-C* or wait for the script to timeout.
 
 A directory */xnat-data* containing the archive, database and log files is created, as described in the [XNAT Setup Overview](XNAT-Installation-Overview)
 
