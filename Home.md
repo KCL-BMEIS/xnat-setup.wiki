@@ -24,7 +24,7 @@ This originated for the [DASHER](https://github.com/KCL-BMEIS/DASHER) project bu
 XNAT-setup has developed to automate most of the maintenance required and to simplify all major updates. 
 
 * Simple to install and deploy. Fill in the config file and build.
-* Automated maintenance: pg_dump, cleaning logs, monitoring site, log rotation.
+* Automated maintenance: pg_dump, cleaning logs, monitoring site, log rotation, in-container updates (apt get via cronjob) 
 * Automatic session importer: DICOMs placed in /xnat-data/import_data_folder will be automatically imported.
 * Easy scripts to backup/restore/update everything.
 * Easy to configure with ldap/proxy/subnet.
