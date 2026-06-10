@@ -14,7 +14,7 @@ To restart:
 `sudo [path-to]/xnat-setup/Linux/restart.sh`
 
 
-## Routine Checks
+## Routine Maintenance
 
 Ensure the host software is regularly updated: 
 
