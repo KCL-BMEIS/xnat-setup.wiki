@@ -13,7 +13,7 @@ This is for upgrading the xnat-setup repo etc. It is only for major updates.
 
 * Note, with XNAT 1.10, the xnat.cfg file has changed to include *xnat-data=* to replace xnat-home, archive, postgresql mount points. Assuming all mount points are already under /xnat-data (./xnat, ./postgresql ./import_data) then leave as /xnat-data in the new xnat.cfg file.
 
-* Postgresql Alpine: In older versions of xnat-setup postgresql:alpine was used. If you an Alpine-based database, then set use_pg_alpine=true in the new xnat.cfg file.
+* Postgresql Alpine: In old versions of xnat-setup postgresql:alpine was used. Apline databases are not compatible with debian databases. Only if you an Alpine-based database, then set use_pg_alpine=true in the new xnat.cfg file. 
 
 * If you are using SSL certificates but do not have a trust cert, comment out ssl_trusted_certificate in ./nginx/xnat_ssl.conf.
 
