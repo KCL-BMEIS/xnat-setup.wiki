@@ -12,7 +12,7 @@ Ensure the host software is regularly updated:
 
 Cronjobs inside the containers updates software inside for the xnat container. 
 
-./Linux/restart.sh runs updates within the containers (apt-get for example). It also performs re-index (concurrent) and vacuum of the postgresql database.  
+`./Linux/restart.sh` runs updates within the containers (apt-get for example). It also performs re-index (concurrent) and vacuum of the postgresql database.  
 
 
 Although updating/re-pulling the base image occasionally recommended. 
