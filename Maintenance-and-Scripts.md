@@ -11,8 +11,9 @@ To stop:
 
 To restart:
 
-`sudo [path-to]/xnat-setup/Linux/restart.sh`
+`sudo cd [path-to]/xnat-setup/Linux/ && ./restart.sh`
 
+This will restart the XNAT docker containers. It updates plugins, updates the software inside the containers, triggers postgresql maintenance script and updates postgresql settings. 
 
 ## Routine Maintenance
 
