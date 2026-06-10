@@ -47,20 +47,17 @@ A warning will appear, asking for confirmation. **Make sure the warning contains
 XNAT should be upgraded. If not, please read the [*troubleshooting* page](troubleshooting)
 
 
-## Automatic update of components:
+## Update of Nginx/Postgresql docker base images:
 
-If you wish to only update individual docker base images of Nginx and Postgresql, download the script into the */xnat-setup/Linux* directory:
-
-[update_images.sh](uploads/754e6e7ca8eb2715c42569b7d75f926a/update_images.sh)
-
+If you wish, you can edit the Dockerfiles /path/ro/xnat-setup/nginx/
 You can then run the script - Warning! This will restart XNAT:
 
 ```
 cd Linux
-sudo ./update_iamges.sh
+sudo ./update_images.sh
 ```
 
-It will also update and upgrade software in the xnat-web container. It creates a nightly *cron job* to automatically update software in the container.
+It will also update and upgrade software in the xnat-web.
 
 You may want to save the container to save the settings. This will replace your existing *xnat* docker image. You could save as *xnat2*, therefore keeping your original image. Then you'd need to update *docker-compose.yml* to select which docker image it uses. To get the container id:
 
