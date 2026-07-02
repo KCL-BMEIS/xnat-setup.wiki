@@ -3,6 +3,20 @@
 * [Installation](XNAT-Installation)
 
 
+## Postgresql Version:
+
+XNAT is best tested with Postgresql 16 as of the beginning of 2026. It should work with v17, please see the discussion below:
+
+https://groups.google.com/g/xnat_discussion/c/chLfPMJ6aP4/m/2j_m0kYQDQAJ
+
+If you wish to use v17 (or higher) edit the file ./postgres/dockerfile and change:
+
+`FROM postgres:16`
+
+to
+
+`FROM postgres:17`
+
 ## Optimise and Configure XNAT Setup Script:
 
 The xnat.cfg file is in 4 separate sections. XNAT, NGINX, TOMCAT and POSTGRESQL. 
