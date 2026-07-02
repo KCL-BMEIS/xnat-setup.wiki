@@ -159,7 +159,7 @@ Follow the instructions for restore_from_pg_backup.sh.
 Nightly backups using pg_dump are already performed, and the script *./Linux/restore_from_pg_backup.sh* can be used to perform a pg_restore from a backup.
 
 
-```
+
 You will have to update the postgresql settings by running the script *./postgres/set_postges_db*:
 
 ```
