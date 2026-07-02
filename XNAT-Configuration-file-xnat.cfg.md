@@ -17,6 +17,8 @@ to
 
 `FROM postgres:17`
 
+In addition in ./xnat/dockerfile, change postgresql-client-16 to postgresql-client-17.
+
 ## Optimise and Configure XNAT Setup Script:
 
 The xnat.cfg file is in 4 separate sections. XNAT, NGINX, TOMCAT and POSTGRESQL. 
