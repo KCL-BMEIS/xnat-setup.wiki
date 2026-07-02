@@ -117,7 +117,23 @@ sudo ./restart.sh
 ```
 **Postgresql Upgrade:**
 
-The xnat-setup script basically uses the official postgresql Docker image. There are currently no modifications therefore you could change docker-compose.yml to use hte most uptodate postgresql 12 (only 12 supported) docker image or follow the instructions above and edit the file *./postgres/Dockerfile*:
+The xnat-setup script uses the official postgresql Docker image as a base image. As of July 2026, v16 is the most tested version. See note above if you wish to update Postgresql. Note, when performing ./restart.sh, postgresql is updated and the database reindexed and vacuumed. 
+
+For major updates, the best method is to perform pg_dump and pg_restore. However for major upgrades, it is best to perform pg_dump and pg_restore from a more uptodate postgresql client. To do this, go into the XNAT container:
+
+`cd ./Linux && ./docker-bash.sh`
+
+
+`apt-get -yq update  && apt-get remove postgresql-client-[old version] && apt-get install postgresql-client-[upgrade version]`
+
+In older versions of xnat-setup, you may have to install postgresql-common first then run the command:
+
+_/usr/share/postgresql-common/pgdg/apt.postgresql.org.sh_
+
+
+Leave overnight for a pg_dump to be performed or run /data/scripts/cronjobs/pg_backup.sh
+
+Edit the file *./postgres/dockerfile*:
 
 `*FROM postgres:VERSION*`
 
@@ -131,10 +147,18 @@ cd  `[path-to]/xnat-setup/postgres
 docker build -t postgres-xnat .
 ```
 
-Then restart docker:
-```
-cd [path-to]/xnat-setup/Linux
-sudo ./restart.sh
+
+
+Follow the instructions for restore_from_pg_backup.sh.
+
+
+
+
+
+
+Nightly backups using pg_dump are already performed, and the script *./Linux/restore_from_pg_backup.sh* can be used to perform a pg_restore from a backup.
+
+
 ```
 You will have to update the postgresql settings by running the script *./postgres/set_postges_db*:
 
