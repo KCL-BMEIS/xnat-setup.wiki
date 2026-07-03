@@ -119,6 +119,14 @@ sudo crontab -l > mycronjobs
 echo "00 02 * * * rsync -avu --delete /xnat-data/xnat/scripts/pg_dump  [path to network location]" >> mycronjobs
 sudo crontab -u root mycronjobs
 ```
+## Add TLS certificates for docker container service:
+
+Copy your directory containing the certificates to /xnat-data/xnat/scripts
+
+The file ./Linux/Dockerfile-AddDockerTLS contains the instructions to rebuild the XNAT container image to configure for TLS (docker build...)
+
+Restart XNAT.
+
 
 ## Configure DQR
 
