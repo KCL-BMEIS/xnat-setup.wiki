@@ -68,7 +68,7 @@ Then run:
 `docker commit [container id] xnat `
 
 
-
+Note for Major updates of Postgresql, follow the instructions below for manual update. 
 
 ## Update xnat.war only:
 
