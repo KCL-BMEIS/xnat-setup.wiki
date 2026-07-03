@@ -125,7 +125,7 @@ For major updates, the best method (although potentially long) is to perform pg_
 
 [Note, upgrade fully if and skip this step if v16 to v17 as the correct client is installed] However for major upgrades, it is best to perform pg_dump and pg_restore from a more uptodate postgresql client. To do this, go into the XNAT container:
 
-`cd ./Linux && ./docker-bash.sh`
+`cd ./Linux && sudo ./docker-bash.sh`
 
 
 `apt-get -yq update  && apt-get remove postgresql-client-[old version] && apt-get install postgresql-client-[upgrade version]`
@@ -159,7 +159,10 @@ Replace [timezone] with your host timezone. Type printenv to see what your host 
 
 Run restore_from_pg_backup.sh and follow the instructions fully.
 
-
+```
+cd [path-to]/xnat-setup/Linux
+sudo ./restore_from_pg_backup.sh
+```
 
 
 Update your postgresql settings:
