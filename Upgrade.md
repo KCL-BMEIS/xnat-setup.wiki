@@ -117,9 +117,13 @@ sudo ./restart.sh
 ```
 **Postgresql Upgrade:**
 
+The current default for xnat-setup is Postgresql v16. The client int eh XNAT container however is v17 in the current version of xnat-setup. If you want to upgrade to v17 from v16, upgrade fully with Postgreql v16 then upgrade Postgresql. 
+
 The xnat-setup script uses the official postgresql Docker image as a base image. As of July 2026, v16 is the most tested version. See note above if you wish to update Postgresql. Note, when performing ./restart.sh, postgresql is updated and the database reindexed and vacuumed. 
 
-For major updates, the best method (although potentially long) is to perform pg_dump and pg_restore. However for major upgrades, it is best to perform pg_dump and pg_restore from a more uptodate postgresql client. To do this, go into the XNAT container:
+For major updates, the best method (although potentially long) is to perform pg_dump and pg_restore. 
+
+[Note, upgrade fully if and skip this step if v16 to v17 as the correct client is installed] However for major upgrades, it is best to perform pg_dump and pg_restore from a more uptodate postgresql client. To do this, go into the XNAT container:
 
 `cd ./Linux && ./docker-bash.sh`
 
@@ -130,6 +134,7 @@ In older versions of xnat-setup, you may have to install postgresql-common first
 
 _/usr/share/postgresql-common/pgdg/apt.postgresql.org.sh_
 
+Continue with these steps if upgrading from v16 to v17:
 
 Nightly backups using pg_dump are already performed, and the script *./Linux/restore_from_pg_backup.sh* can be used to perform a pg_restore from a backup.
 
