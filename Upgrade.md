@@ -119,7 +119,7 @@ sudo ./restart.sh
 
 The xnat-setup script uses the official postgresql Docker image as a base image. As of July 2026, v16 is the most tested version. See note above if you wish to update Postgresql. Note, when performing ./restart.sh, postgresql is updated and the database reindexed and vacuumed. 
 
-For major updates, the best method is to perform pg_dump and pg_restore. However for major upgrades, it is best to perform pg_dump and pg_restore from a more uptodate postgresql client. To do this, go into the XNAT container:
+For major updates, the best method (although potentially long) is to perform pg_dump and pg_restore. However for major upgrades, it is best to perform pg_dump and pg_restore from a more uptodate postgresql client. To do this, go into the XNAT container:
 
 `cd ./Linux && ./docker-bash.sh`
 
@@ -144,15 +144,12 @@ Then run:
 
 ```
 cd  `[path-to]/xnat-setup/postgres
-docker build -t postgres-xnat .
+docker build  --build-arg TIMEZONE=[timezone] -t postgres-xnat .
 ```
+Replace [timezone] with your host timezone. Type printenv to see what your host timezone is (TZ), for example Europe/London. 
 
 
-
-Follow the instructions for restore_from_pg_backup.sh.
-
-
-
+Run restore_from_pg_backup.sh and follow the instructions fully.
 
 
 
