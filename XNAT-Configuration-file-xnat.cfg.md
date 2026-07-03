@@ -192,5 +192,12 @@ You can specify the docker subnet that docker uses, to avoid clashes with other 
 
 *docker_subnet=*
 
+
+ If you have TLS certificates for the docker container service, place the folder contianing the certificates in: ./scripts/ directory and set to true:
+
+*docker_tls=false*
+
+The container service will only work if SSL certificates are installed.
+
 **Optional Next step:** [Installing Behind a Proxy](Installing-Behind-a-Proxy)
 **Next step:** [Configure Post-Install](Configure-XNAT-Post-Install)
