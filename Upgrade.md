@@ -131,6 +131,8 @@ In older versions of xnat-setup, you may have to install postgresql-common first
 _/usr/share/postgresql-common/pgdg/apt.postgresql.org.sh_
 
 
+Nightly backups using pg_dump are already performed, and the script *./Linux/restore_from_pg_backup.sh* can be used to perform a pg_restore from a backup.
+
 Leave overnight for a pg_dump to be performed or run /data/scripts/cronjobs/pg_backup.sh
 
 Edit the file *./postgres/dockerfile*:
@@ -139,6 +141,7 @@ Edit the file *./postgres/dockerfile*:
 
 The tags are available on [dockerhub](https://hub.docker.com/_/postgres?tab=tags&page=1)
 
+Edit xnat.cfg to update your postgresql settings for your new version of Postgresql.
 
 Then run:
 
@@ -153,11 +156,8 @@ Run restore_from_pg_backup.sh and follow the instructions fully.
 
 
 
-Nightly backups using pg_dump are already performed, and the script *./Linux/restore_from_pg_backup.sh* can be used to perform a pg_restore from a backup.
 
-
-
-You will have to update the postgresql settings by running the script *./postgres/set_postges_db*:
+Update your postgresql settings:
 
 ```
 cd [path to]/xnat-setup/postgres
