@@ -6,6 +6,7 @@
 * [Firewall/DQR](Troubleshooting-Common-Issues#firewalldqr)
 * [DQR Upgrade bug](Troubleshooting-Common-Issues#dqr-upgrade-bug)
 * [Tomcat Stops When Downloading Zipped Sessions](Troubleshooting-Common-Issues#tomcat-stops-when-downloading-zipped-sessions)
+* [SQL errors](Troubleshooting-Common-Issues#sql-tomcat-log-error)
 
 
 ## Do NOT attempt to rebuild XNAT. 
@@ -175,6 +176,7 @@ Example in /path/to/xnat/tomcat_logs/sql.log:
 org.postgresql.util.PSQLException: ERROR: could not create unique index "idx_xs_item_cache_lookup"
   Detail: Key (elementname, ids)=(xdat:user, XXX) is duplicated.
 `
+
 Usually caused by concurrency gone wrong. Just delete the table:
 
 `./docker-bash.sh pg`
