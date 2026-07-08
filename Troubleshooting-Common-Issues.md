@@ -167,5 +167,22 @@ https://groups.google.com/g/xnat_discussion/c/HwER8wwYe8g
 People often download very large zip files from the web interface - often 10s of GBs in size. This causes Tomcat to stop due to memory issues. Tell the person trying to download giant zip files to stop and use the XNAT Desktop CLient  (which uses REST to download individual files). 
 
 
+## SQL tomcat log error: 
+
+Example in /path/to/xnat/tomcat_logs/sql.log: 
+
+`An database or SQL error occurred trying to validate or create the XNAT item cache.
+org.postgresql.util.PSQLException: ERROR: could not create unique index "idx_xs_item_cache_lookup"
+  Detail: Key (elementname, ids)=(xdat:user, XXX) is duplicated.
+`
+Usually caused by concurrency gone wrong. Just delete the table:
+
+`./docker-bash.sh pg`
+
+run this in psql: 
+
+`DELETE FROM xs_item_cache`
+
+
 
 
