@@ -72,7 +72,7 @@ In the *Linux* directory are the scripts for managing XNAT.
 
 ## save/backup XNAT:
 
-This makes a backup of EVERYTHING. If you do not want the archive zipped and backed up (which is likely if it is large), edit the script first.
+This makes a backup of EVERYTHING. 
 
 A directory path/to/xnat-setup/Linux/backup is created. 
 
@@ -80,11 +80,11 @@ The script performs a pg_dump within the container, and cleans the image of exce
 
 _/xnat-data/postgresql_ is backed up
 
-_/xnat-data/xnat_ is backed up. If you do not wish the archive/build/cache directories to be backed up, or edit the script beforehand. 
-
 `cd [path_to]/xnat-setup/Linux/`
 
 `sudo ./save_and_restore.sh save`
+
+_/xnat-data/xnat_ may be very large. The script asks to confirm whether to back this directory up. 
 
 To restore XNAT from the backup directory:
 
