@@ -120,7 +120,7 @@ You can also adjust the Max Concurrent Finalizing Jobs in the Plugin Settings/Ed
 
 *ssl_key_file* = Name of the key file - no paths, just filename
 
-*ssl_trust_file* = Name of the key file - no paths, just filename
+*ssl_trust_file* = Name of the key file - no paths, just filename. If you have no trust certificate put 'none'.
 
 *ssl_dhparam_file* = dhparam.pem - - this is generated on the server. To generate run *openssl dhparam -out dhparam.pem 4096*
 
