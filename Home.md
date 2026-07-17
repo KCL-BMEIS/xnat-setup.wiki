@@ -3,11 +3,9 @@
 ## Overview:
 
 
-**Updates 4June26: XNAT 1.10, branch 2-jdk21. Highly recommended. Minor code cleanup/improvements ongoing but works**
+**UPDATE: 17th July 26: This is for XNAT 1.10+, using JDK21.**
 
 The wiki is in the process of being updated but it may take some time. Please report any bugs/mistakes. 
-
-
 
 The xnat-setup script creates an XNAT Docker stack and all the necessary software, maintenance scripts and file structures required for an XNAT server. A docker container is similar to a Virtual Machine, therefore it does not affect the host computer and agnostic to the operating system of the host computer. 
 
