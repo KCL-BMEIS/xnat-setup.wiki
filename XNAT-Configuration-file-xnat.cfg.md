@@ -110,7 +110,7 @@ You can also adjust the Max Concurrent Finalizing Jobs in the Plugin Settings/Ed
 
 *psql_pwd =* The password for the postgresql database. This needs to be complex.
 
-*xnat-data =* The directory containing all the docker mount points for the docker containers, including the archive. The default is /xnat-data. 
+*xnat-data =* The directory containing all the mount points for the docker containers, including the archive and database. The default is /xnat-data. 
 
 **SSL CONFIG:**
 
