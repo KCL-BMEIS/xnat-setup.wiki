@@ -121,9 +121,11 @@ sudo crontab -u root mycronjobs
 ```
 ## Add TLS certificates for docker container service:
 
-Copy your directory containing the certificates to /xnat-data/xnat/scripts
 
-The file ./Linux/Dockerfile-AddDockerTLS contains the instructions to rebuild the XNAT container image to configure for TLS (docker build...)
+
+If you selected False for docker-tls in the xnat.cfg, the file ./Linux/Dockerfile-AddDockerTLS contains the instructions to rebuild the XNAT container image to configure for TLS (docker build...)
+
+Copy your directory containing the certificates to /xnat-data/xnat/scripts
 
 Restart XNAT.
 
