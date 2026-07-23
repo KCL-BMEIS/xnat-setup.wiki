@@ -146,6 +146,8 @@ Edit the file *./postgres/dockerfile*:
 
 The tags are available on [dockerhub](https://hub.docker.com/_/postgres?tab=tags&page=1)
 
+If you are using an Alpine image upgrade to an Alpine image. 
+ 
 Edit xnat.cfg to update your postgresql settings for your new version of Postgresql.
 
 Then run:
