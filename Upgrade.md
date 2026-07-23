@@ -115,7 +115,7 @@ Then restart docker:
 cd [path-to]/xnat-setup/Linux
 sudo ./restart.sh
 ```
-**Postgresql Upgrade:**
+## Postgresql Upgrade:
 
 The current default for xnat-setup is Postgresql v16. The client int eh XNAT container however is v17 in the current version of xnat-setup. If you want to upgrade to v17 from v16, upgrade fully with Postgreql v16 then upgrade Postgresql. 
 
