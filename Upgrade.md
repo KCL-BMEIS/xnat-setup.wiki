@@ -166,6 +166,11 @@ Replace [timezone] with your host timezone. Type printenv to see what your host 
 
 `docker build  --build-arg TIMEZONE=Europe/London -t postgres-xnat .`
 
+If using alpine, edit dockerfile-alpine then run:
+
+`docker build  --build-arg TIMEZONE=Europe/London -f dockerfile-alpine -t postgres-xnat .`
+
+
 
 Run restore_from_pg_backup.sh and follow the instructions fully:
 
