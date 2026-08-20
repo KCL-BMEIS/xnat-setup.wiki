@@ -100,7 +100,7 @@ You can also adjust the Max Concurrent Finalizing Jobs in the Plugin Settings/Ed
 
 *site_name =*  Name of the XNAT Instance. No spaces, no underscores or other special characters.
 
-*xnat_host =* URL or IP Address of XNAT instance. 
+*xnat_host =* URL or IP Address of XNAT instance. Required. 
 
 *xnat_admin_user* = The XNAT Administrator user that will be created during installation. 
 
