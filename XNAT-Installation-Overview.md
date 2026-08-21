@@ -3,6 +3,7 @@
 
 ## XNAT:
 
+**The xnat-setup script automatically creates all directories required. In most cases, you only need to edit the xnat.cfg file to install xnat, even if using mounted storage.**
 
 The xnat-setup repo contains separate folders for each container. in addition:
 
