@@ -13,7 +13,7 @@ The xnat-setup repo contains separate folders for each container. in addition:
 * _/path/to/xnat-setup/certs_: place all your SSL certificates here before building.
 * _/path/to/xnat-setup/scripts:_ This cotnains all the scripts that run within the XNAT docker container. In addition there's optional cronjobs that can be run on the host server. 
 
-When XNAT is built, it creates a directory _/xnat-data_ which contains all the container mount points - including the database and archive. 
+When XNAT is built, it creates a directory _xnat-data_ (the path is configured in xnat.cfg) which contains all the container mount points - including the database and archive. 
 
 XNAT is a Java web application, written in Java. Apache Tomcat is an open-source server for dynamic Java web applications.  XNAT relies on Java, Apache Tomcat 9, Postgresql and Nginx.
 
