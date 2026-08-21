@@ -3,6 +3,8 @@
 
 ## XNAT:
 
+**The script creates all the directories necessary. You do not have to create directories beforehand. **
+
 The xnat-setup repo contains seperate folders for each container. in addition:
 
 * _/path/to/xnat-setup/Linux:_  This contains all the maintenance scripts. For example, build.sh, restart.sh, update_xnar_war.sh
