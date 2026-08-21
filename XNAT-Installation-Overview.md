@@ -41,18 +41,10 @@ Postgresql is the database backend of XNAT. It stores all the data for XNAT. The
 
 Nginx is a server used as a front-end proxy - it manages the SSL certificates and routes traffic towards the Tomcat web server, which hosts XNAT.
 
-**UFW / iptables:**
-
-Iptables is the Linux firewall software. iptables can be tricky to configure. UFW (Uncomplicated Firewall) is a tool to ease the configuration of iptables. An example of a UFW command:
-
-`ufw allow https`
-
-This is DISABLED by default. If running inside Docker, install UFW on your host computer and configure the firewall. 
-
 
 **File system:**
 
-As these are virtual machines, their filesystems are also virtual. Certain directories are *mapped* to the *host* server. All the mount directories are contained within */xnat-data*. This is configured within the *xnat.cfg* file. Highly recommend to stay with the default at present. These directories are automatically created during the build. 
+As these are virtual machines, their filesystems are also virtual. Certain directories are *mapped* to the *host* server. All the mount directories are contained within */xnat-data*, which is configured in the xnat.cfg file (default /xnat-data). This is configured within the *xnat.cfg* file. Highly recommend to stay with the default at present. These directories are automatically created during the build. 
 
 ```
 Postgresql:
