@@ -52,7 +52,7 @@ This is DISABLED by default. If running inside Docker, install UFW on your host 
 
 **File system:**
 
-As these are virtual machines, their filesystems are also virtual. Certain directories are *mapped* to the *host* server. All the mount directories are contained within */xnat-data*. This is configured within the *xnat.cfg* file. Highly recommend to stay with the default at present.
+As these are virtual machines, their filesystems are also virtual. Certain directories are *mapped* to the *host* server. All the mount directories are contained within */xnat-data*. This is configured within the *xnat.cfg* file. Highly recommend to stay with the default at present. These directories are automatically created during the build. 
 
 ```
 Postgresql:
