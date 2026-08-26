@@ -130,9 +130,9 @@ These settings are not currently used.
 
 *memory* = 
 
-This is used for the Garbage Collector and also when performing a postgreql dump/restore in parallel:
+cpu_cores dictates how many cpu cores are used for the Garbage Collector and also when performing a postgreql dump/restore in parallel. This is performed int he XNAT container and as such consideration should be given to how many cores are available to the container - and not reserved by the Postgresql container and other processes):
 
-*cpu_cores* =
+*cpu_cores* = 
 
 **TOMCAT:**
 
