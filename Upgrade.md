@@ -7,7 +7,7 @@ Plugins and XNAT should be updated regularly. See maintenance for updating the X
 
 ## Upgrade of xnat-setup:
 
-**For XNAT 1.9x -> 1.10, this is required.**
+**For 1.10.2.1, this is required.**
 
 
 
