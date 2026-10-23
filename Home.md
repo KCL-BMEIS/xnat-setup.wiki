@@ -2,7 +2,7 @@
 
 ## Overview:
 
-** UPDATE: 23rd October 26: Use only 1.10.2.1 due to security issues. The branch 3-xnat110-fixes has yet to be merged tot he main branch but is the latest version, it has to be used,  and should work well. Please message if errors are encountered.
+**UPDATE: 23rd October 26: Use only 1.10.2.1 due to security issues. The branch 3-xnat110-fixes has yet to be merged tot he main branch but is the latest version, it has to be used,  and should work well. Please message if errors are encountered.**
 
 **UPDATE: 17th July 26: This is for XNAT 1.10+, using JDK21.**
 
