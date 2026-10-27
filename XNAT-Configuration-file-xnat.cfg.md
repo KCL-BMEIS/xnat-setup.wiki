@@ -38,7 +38,7 @@ For Postgresql, you can use this calculator to optimise for your system:
 
 https://pgtune.leopard.in.ua/#/
 
-Select *postgresql V16*, *Linux*, *Mixed type of applciation* and click on the *Generate* button. Select at least 100 *max connections*. Copy and paste the contents of *postgresql.conf* tab into xnat.cfg, replacing the default values.
+Select *postgresql V16*, *Linux*, *Mixed type of applciation* and click on the *Generate* button. Select at least 100 *max connections* - on preferably 200. Copy and paste the contents of *postgresql.conf* tab into xnat.cfg, replacing the default values.
 
 You may want to increase Tomcat resource, for example *Xms=1024, Xmx=4096*. You can do this in the *xnat.cfg* files.
 
