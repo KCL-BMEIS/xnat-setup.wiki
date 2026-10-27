@@ -138,4 +138,6 @@ https://gitlab.com/KCL-BMEIS/Data-Analytics/DaDa/-/wikis/DQR-Pluigin-and-Testing
 
 https://gitlab.com/KCL-BMEIS/Data-Analytics/DaDa/-/wikis/Configure-the-Container-Service-and-Installing-Facemasking-Container
 
+## Optimise Performance
 
+Administer - Async Operations  -consider reducing Core Pool Size to 150.
