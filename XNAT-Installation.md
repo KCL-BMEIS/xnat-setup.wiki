@@ -84,6 +84,14 @@ Only if you need to configure the firewall yourself (in most cases your IT team 
 
 Follow the [user guide](XNAT-Configuration-file-xnat.cfg).
 
+**LDAP:** 
+
+if you have selected true for the LDAP plugin, configure the file:
+
+`ldap-provider.properties`
+
+ using the templates and instructions in  /path/to/xnat-setup/Linux/ldap. 
+
 **Installing behind a Proxy**
 
 If you are installing behind a proxy, you will need to complete some additional steps. 
@@ -111,18 +119,6 @@ A directory */xnat-data* containing the archive, database and log files is creat
 **Adding External Storage:**
 
 If you are using external storage to store your images, use the default settings for *xnat_data* (*/xnat-data*) and then follow the steps in [maintenance page](Maintenance-and-Scripts) to add external storage to the mount points.
-
-**LDAP:**
-
-Instructions can be found in /path/to/xnat-setup/Linux/ldap. Confgure the file:
-
-`ldap-provider.properties`
-
-Run:
-
-`./build_ldap_images.sh`
-
-Follow the instructions printed out, edit docker-compose.yml and restart XNAT.
 
 
 **Configure XNAT post-install:**
