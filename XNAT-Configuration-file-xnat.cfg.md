@@ -5,19 +5,17 @@
 
 ## Postgresql Version:
 
-XNAT is best tested with Postgresql 16 as of the beginning of 2026. It should work with v17, please see the discussion below:
+The current version is v17. 
 
-https://groups.google.com/g/xnat_discussion/c/chLfPMJ6aP4/m/2j_m0kYQDQAJ
-
-If you wish to use v17 (or higher) edit the file ./postgres/dockerfile and change:
-
-`FROM postgres:16`
-
-to
+If you wish to use a different version (v18 is compatible but I have not tested this) edit the file ./postgres/dockerfile and change:
 
 `FROM postgres:17`
 
-In addition in ./xnat/dockerfile, change postgresql-client-16 to postgresql-client-17.
+to
+
+`FROM postgres:18`
+
+In addition in ./xnat/dockerfile, change postgresql-client-17 to postgresql-client-18.
 
 ## Optimise and Configure XNAT Setup Script:
 
@@ -38,7 +36,7 @@ For Postgresql, you can use this calculator to optimise for your system:
 
 https://pgtune.leopard.in.ua/#/
 
-Select *postgresql V16*, *Linux*, *Mixed type of applciation* and click on the *Generate* button. Select at least 100 *max connections* - on preferably 200. Copy and paste the contents of *postgresql.conf* tab into xnat.cfg, replacing the default values.
+Select *postgresql V17*, *Linux*, *Mixed type of applciation* and click on the *Generate* button. Select at least 100 *max connections* -  preferably 200. Copy and paste the contents of *postgresql.conf* tab into xnat.cfg, replacing the default values.
 
 You may want to increase Tomcat resource, for example *Xms=1024, Xmx=4096*. You can do this in the *xnat.cfg* files.
 
@@ -79,7 +77,7 @@ When you build XNAT a copy of the docker-compose-stack.yml is made and renamed *
 
 **Large Batch Processing:**
 
-If you are running large batch processing, you will need to ensure the postgresql *max*connections* setting is sufficiently high for the maximum number number of parallel processes (>100?). XNAT will run in *swarm* mode, as is the XNAT docker container service. If you are running on the same server (not recommended),  any *memory-resource* limits set in the XNAT containers will work along with XNAT. 
+If you are running large batch processing, you will need to ensure the postgresql *max*connections* setting is sufficiently high and this is matched by the XNAT/Tomcat settings. XNAT will run in *swarm* mode, as is the XNAT docker container service. If you are running on the same server (not recommended),  any *memory-resource* limits set in the XNAT containers will work along with XNAT. 
 
 In addition, each container generates a new unique connection. If running many hundreds of containers per hour, you will need to adjust the *Maximum Concurrent Sessions* allowed in the XNAT Administer Menu (Site Administration/Security).
 
@@ -92,6 +90,9 @@ Where XXXX is the memory in MB required to launch the container - if there is in
 You can also adjust the Max Concurrent Finalizing Jobs in the Plugin Settings/Edit Container Service Host:
 
 <img width="652" height="577" alt="image" src="https://github.com/user-attachments/assets/a4b58a4d-54cc-4167-820d-da750536732a" />
+
+See Post-installation instructions for further details.
+
 
 ## XNAT.cfg file:
 
