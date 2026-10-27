@@ -130,14 +130,10 @@ Copy your directory containing the certificates to /xnat-data/xnat/scripts
 Restart XNAT.
 
 
-## Configure DQR
+## Configure DQR and Container Service
 
-https://gitlab.com/KCL-BMEIS/Data-Analytics/DaDa/-/wikis/DQR-Pluigin-and-Testing
-
-## Configure Container Service
-
-https://gitlab.com/KCL-BMEIS/Data-Analytics/DaDa/-/wikis/Configure-the-Container-Service-and-Installing-Facemasking-Container
+Please read the XNAT documentation.
 
 ## Optimise Performance
 
-Administer - Async Operations  -consider reducing Core Pool Size to 150.
+Administer - Async Operations  - consider reducing Core Pool Size to 150, for example, depending on max_connections in your postgresql settings. 
