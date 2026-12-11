@@ -44,13 +44,13 @@ Check for space occasionally, to ensure that your disk is not filling up. Cronjo
 
 ## Updating plugins and XNAT version
 
-For just updating plugins that are listed in xnat.cfg, change the version in the xnat.cfg. If not listed, then add or replace existing in ./xnat-setup/plugins directory.  Then restart XNAT: 
+For just updating plugins that are listed in xnat.cfg, change the version in the xnat.cfg ensuring the versions are compatible with your XNAT version. If not listed, then add or replace existing in ./xnat-setup/plugins directory.  Then restart XNAT: 
 
 `cd /path/to/xnat-setup/Linux && sudo ./restart.sh`
 
 Check XNAT for updates to plugins and XNAT itself. Fill in xnat.cfg with the latest xnat version and plugin versions (ensuring the plugin versions are compatible) and run: 
 
-`cd ./Linux && sudo ./update_xnat_war.sh `
+`cd ./Linux && sudo ./update_images.sh
 
 Warning: this will restart XNAT. 
 
@@ -66,9 +66,8 @@ In the *Linux* directory are the scripts for managing XNAT.
 
 *./restart.sh* - This will restart the XNAT docker containers. This often solves some issues. See [Troubleshooting](Troubleshooting-Common-Issues). It updates plugins, updates the software inside the containers, triggers postgresql maintenance script and updates postgresql settings. 
 
-*./update_xnat_war.sh* - for just updating the XNAT war file (for minor releases), you can run this. 
 
-*./update_images* - this updates XNAT the base images of postgresql and nginx. It restarts XNAT.
+*./update_images* - this updates and rebuilds all docker images and can be used to upgrade XNAT. It restarts XNAT.
 
 ## save/backup XNAT:
 
