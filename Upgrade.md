@@ -48,9 +48,7 @@ XNAT should be upgraded. If not, please read the [*troubleshooting* page](troubl
 
 ## Update of Nginx/Postgresql/XNAT:
 
-If you wish, you can edit the Dockerfiles /path/to/xnat-setup/nginx/.
-
-You can update the XNAT version too. Edit xnat.cfg with the new XNAT version and compatible plugins, edit docker-compose.yml to use the new XNAT docker image (xnat:1.10.3 for example). Then run the script.
+The script update_images.sh will pull the latest docker base images and rebuild the docker images. With this, you may wish to make changes to the files in ./xnat/conf1 directory, for example setenv.sh.  To update the XNAT version,  edit xnat.cfg with the new XNAT version and compatible plugins, and edit docker-compose.yml to use the new XNAT docker image (xnat:1.10.3 for example). 
 
 You can then run the script - Warning! This will restart XNAT:
 
