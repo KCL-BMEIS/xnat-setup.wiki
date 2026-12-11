@@ -7,9 +7,7 @@ Plugins and XNAT should be updated regularly. See maintenance for updating the X
 
 ## Upgrade of xnat-setup:
 
-**For 1.10.2.1, this is required.**
-
-
+**To upgrade to 1.10.2.1, this is required.** It is not required to upgrade from 1.10.2.1 -> 1.10.3+
 
 This is for upgrading the xnat-setup repo etc. It is only for major updates. 
 
@@ -48,9 +46,12 @@ A warning will appear, asking for confirmation. **Make sure the warning contains
 XNAT should be upgraded. If not, please read the [*troubleshooting* page](troubleshooting)
 
 
-## Update of Nginx/Postgresql docker base images:
+## Update of Nginx/Postgresql/XNAT:
 
-If you wish, you can edit the Dockerfiles /path/ro/xnat-setup/nginx/
+If you wish, you can edit the Dockerfiles /path/to/xnat-setup/nginx/.
+
+You can update the XNAT version too. Edit xnat.cfg with the new XNAT version and compatible plugins, edit docker-compose.yml to use the new XNAT docker image (xnat:1.10.3 for example). Then run the script.
+
 You can then run the script - Warning! This will restart XNAT:
 
 ```
@@ -58,20 +59,11 @@ cd Linux
 sudo ./update_images.sh
 ```
 
-It will also update and upgrade software in the xnat-web.
-
-You may want to save the container to save the settings. This will replace your existing *xnat* docker image. You could save as *xnat2*, therefore keeping your original image. Then you'd need to update *docker-compose.yml* to select which docker image it uses. To get the container id:
-
-`docker ps`
-
-Then run:
-
-`docker commit [container id] xnat `
-
-
 Note for Major updates of Postgresql, follow the instructions below for manual update. 
 
 ## Update xnat.war only:
+
+DEPRECATED: Use update_images.sh
 
 If you wish to keep everything the same, but just update your xnat.war file, update your xnat.cfg file to the newest xnat version:
 
@@ -88,34 +80,10 @@ Place this script in your Linux directory:
 
 ## Manual update of components:
 
+
+
 These instructions are effectively the contents of the automatic script.
 
-**Nginx upgrade:**
-
-You may wish to upgrade the nginx settings. All files are located in *[path-to]/xnat-setup/nginx*. Most importantly the files *Dockerfile* and *xnat.conf*
-
-To upgrade nginx, ensure that the xnat.conf file is uptodate. Use [this site](https://ssl-config.mozilla.org/#server=nginx&version=1.20.1&config=intermediate&openssl=1.1.1d&guideline=5.6) to find the appropriate *intermediate* settings. 
-
-Edit the *Dockerfile* and change the nginx tag. This is the very first line in the format: 
-
-`*FROM nginx:VERSION-alpine*`
-
-
-The xnat-setup script uses alpine image. Tags can be found [https://hub.docker.com/_/nginx?tab=tags&page=1&ordering=last_updated](https://hub.docker.com/_/nginx?tab=tags&page=1&ordering=last_updated)
-
-
-Then run:
-
-```
-cd  `[path-to]/xnat-setup/nginx
-docker build -t nginx-xnat1 .
-```
-
-Then restart docker:
-```
-cd [path-to]/xnat-setup/Linux
-sudo ./restart.sh
-```
 ## Postgresql Upgrade:
 
 The current default for xnat-setup is Postgresql v16. The client in the XNAT container however is v17 in the current version of xnat-setup (>XNAT 1.10). If you do not have this version,  upgrade xnat-setup fully with Postgreql v16 and then upgrade Postgresql after using the following instructions. 
