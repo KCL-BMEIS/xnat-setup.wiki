@@ -7,7 +7,7 @@ Plugins and XNAT should be updated regularly. See maintenance for updating the X
 
 ## Upgrade of xnat-setup:
 
-**To upgrade to 1.10.2.1, this is required.** It is not required to upgrade from 1.10.2.1 -> 1.10.3+
+**To upgrade to 1.10.2.1+ from a previous version, this is required.** It is not required to upgrade from 1.10.2.1 -> 1.10.3+
 
 This is for upgrading the xnat-setup repo etc. It is only for major updates. 
 
