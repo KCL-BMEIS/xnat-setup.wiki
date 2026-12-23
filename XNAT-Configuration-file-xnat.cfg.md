@@ -19,7 +19,7 @@ In addition in ./xnat/dockerfile, change postgresql-client-17 to postgresql-clie
 
 ## Optimise and Configure XNAT Setup Script:
 
-The xnat.cfg file is in 4 separate sections. XNAT, NGINX, TOMCAT and POSTGRESQL. 
+Most things are configured via the xnat.cfg file and the docker-compose-stack.yml file. A template xnat-empty.cfg. Rename this xnat.cfg. 
 
 
 **Optimise:**
