@@ -59,21 +59,7 @@ sudo ./update_images.sh
 
 Note for Major updates of Postgresql, follow the instructions below for manual update. 
 
-## Update xnat.war only:
 
-DEPRECATED: Use update_images.sh
-
-If you wish to keep everything the same, but just update your xnat.war file, update your xnat.cfg file to the newest xnat version:
-
-`xnat_version=XXX`
-
-Read the release notes to ensure that you are able to update easily from your current version and that plugins are compatible (you may have to update your plugins).
-
-Place this script in your Linux directory:
-
-[update_xnat_war.sh](uploads/4c25285ecf59201781f640e02bffb2c0/update_xnat_war.sh)
-
-`sudo cd Linux && ./update_xnat_war.sh`
 
 
 ## Manual update of components:
